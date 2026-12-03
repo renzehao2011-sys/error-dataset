@@ -26,6 +26,7 @@
 | [013](./errors/ERR-013-ab-hardcoded-and-faked.md) | 消融脚本硬编码，伪造出「0/3」 | S0 |
 | [014](./errors/ERR-014-100pct-called-stable.md) | 60/60 被当成「稳定 100%」 | S2 |
 | [015](./errors/ERR-015-tautological-assertion.md) | **测试断言是 `if False else True`，永远通过** | S0 |
+| [016](./errors/ERR-016-tar-exclude-overmatch.md) | `tar --exclude='README.md'` 排除了所有目录的 README | S2 |
 
 ### AI 协作陷阱（AI-PAT）
 
