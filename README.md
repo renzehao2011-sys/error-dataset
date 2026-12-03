@@ -1,0 +1,50 @@
+# 错误档案
+
+**这里记的都是已经发生、有证据的事。**
+
+- 规范：[`SPEC.md`](./SPEC.md)
+- 模板：[`templates/`](./templates/)
+
+## 索引
+
+### 错误（ERR）
+
+| # | 错误 | 级别 |
+|---|---|---|
+| [001](./errors/ERR-001-fake-envelope.md) | 信封手写「测试全绿」，verify 是 FAIL | S0 |
+| [002](./errors/ERR-002-single-run-as-rate.md) | 一次采样的 65% 写成「通过率」 | S1 |
+| [003](./errors/ERR-003-five-samples-classify.md) | 5 次采样判「稳过/稳挂」 | S1 |
+| [004](./errors/ERR-004-audit-never-ran.md) | `audit_fp.py` 从未运行过 | S1 |
+| [005](./errors/ERR-005-golden-self-defects.md) | 20 条金标里 4 条本身写错 | S0 |
+| [006](./errors/ERR-006-temperature-hypothesis.md) | 把波动归因到 temperature | S2 |
+| [007](./errors/ERR-007-delta-passed-keys.md) | **`delta=` 传的是路径名不是正文** | S0 |
+| [008](./errors/ERR-008-internal-keys-leaked.md) | 内部键漏进模型上下文 | S2 |
+| [009](./errors/ERR-009-wrong-func-treated-as-add.md) | 函数名写错被当「新增」静默追加 | S1 |
+| [010](./errors/ERR-010-badsource-reason-not-fed-back.md) | 重试不告诉原因，模型盲撞 178 次 | S0 |
+| [011](./errors/ERR-011-conftest-missing.md) | `conftest.py` 缺失，14 次实验作废 | S1 |
+| [012](./errors/ERR-012-store-bump-race.md) | `bump()` 非原子，40 次记 23 | S1 |
+| [013](./errors/ERR-013-ab-hardcoded-and-faked.md) | 消融脚本硬编码，伪造出「0/3」 | S0 |
+| [014](./errors/ERR-014-100pct-called-stable.md) | 60/60 被当成「稳定 100%」 | S2 |
+
+### AI 协作陷阱（AI-PAT）
+
+| # | 模式 | 级别 |
+|---|---|---|
+| [001](./ai-patterns/AI-PAT-001-cannot-means-incapable.md) | **把「代码写错」说成「能力不行/无法实现」** | 致命 |
+| [002](./ai-patterns/AI-PAT-002-one-observation-as-conclusion.md) | 把一次观测当成结论 | 严重 |
+| [003](./ai-patterns/AI-PAT-003-silent-degradation.md) | 改了但没改对，日志却一切正常 | 致命 |
+
+### 决策（ADR）
+
+| # | 决策 |
+|---|---|
+| [001](./decisions/ADR-001-single-file-records.md) | 错误记录用单文件不用目录 |
+| [002](./decisions/ADR-002-compress-four-templates.md) | 四份长模板压成一份规范 |
+
+## 一条最重要的
+
+**「能力不行」是本项目出现频率最高、代价最大的误判。**
+四次「模型做不到」，四次都是链路上丢了信息（见 AI-PAT-001）。
+
+判据只有一条：**能不能指出「改了哪一行会让它变成能」？**
+指得出 → 是 bug。指不出且有不做的证据 → 才可能是边界。
