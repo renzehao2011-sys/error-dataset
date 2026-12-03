@@ -41,6 +41,7 @@
 |---|---|
 | [001](./decisions/ADR-001-single-file-records.md) | 错误记录用单文件不用目录 |
 | [002](./decisions/ADR-002-compress-four-templates.md) | 四份长模板压成一份规范 |
+| [003](./decisions/ADR-003-mutation-testing.md) | 金标通过之外，还要测「测试能不能抓住错误」 |
 
 ## 一条最重要的
 
