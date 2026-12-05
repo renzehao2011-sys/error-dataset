@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 20 条。
+一行一条，按编号排。共 22 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -24,3 +24,5 @@
 | ERR-018 | 「去掉 X」的配置写成了「换成 X」，矩阵结论方向相反 | S2 | Fixed | [`ERR-018-subtract-written-as-swap.md`](./ERR-018-subtract-written-as-swap.md) |
 | ERR-019 | 「十一项门禁」实际只有十道，README 和脚本注释都这么写 | S3 | Fixed | [`ERR-019-gate-count-mismatch.md`](./ERR-019-gate-count-mismatch.md) |
 | ERR-020 | 用 2 条金标判「参数测不出来」，并把结论写进不做清单 | S1 | Fixed | [`ERR-020-two-golden-judge-unmeasurable.md`](./ERR-020-two-golden-judge-unmeasurable.md) |
+| ERR-021 | 把「结果不明确」写成「测不出来」，且数字无留档 | S2 | Fixed | [`ERR-021-unclear-written-as-no-diff.md`](./ERR-021-unclear-written-as-no-diff.md) |
+| ERR-022 | 把「结构化自陈」当成「自审查」，还配了一条假检查 | S1 | Mitigated | [`ERR-022-self-audit-is-self-report.md`](./ERR-022-self-audit-is-self-report.md) |
