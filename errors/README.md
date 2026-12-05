@@ -1,0 +1,25 @@
+# 错误索引
+
+一行一条，按编号排。共 19 条。
+
+| 编号 | 一句话 | 级别 | 状态 | 文件 |
+|---|---|---|---|---|
+| ERR-001 | 信封手写「测试全绿」，同一轮 verify 是 FAIL | S0 | Fixed | [`ERR-001-fake-envelope.md`](./ERR-001-fake-envelope.md) |
+| ERR-002 | 把一次采样的 65% 写成「通过率」 | S1 | Fixed | [`ERR-002-single-run-as-rate.md`](./ERR-002-single-run-as-rate.md) |
+| ERR-003 | 用 5 次采样判「稳过 / 稳挂」 | S1 | Fixed | [`ERR-003-five-samples-classify.md`](./ERR-003-five-samples-classify.md) |
+| ERR-004 | `audit_fp.py` 从未成功运行过 | S1 | Fixed | [`ERR-004-audit-never-ran.md`](./ERR-004-audit-never-ran.md) |
+| ERR-005 | 20 条金标里 4 条本身写错 | S0 | Fixed | [`ERR-005-golden-self-defects.md`](./ERR-005-golden-self-defects.md) |
+| ERR-006 | 把波动归因到 temperature | S2 | Fixed | [`ERR-006-temperature-hypothesis.md`](./ERR-006-temperature-hypothesis.md) |
+| ERR-007 | `delta=` 传给模型的是路径名，不是文件内容 | S0 | Fixed | [`ERR-007-delta-passed-keys.md`](./ERR-007-delta-passed-keys.md) |
+| ERR-008 | runner 内部键（`__error__` / `__refuse__`）漏进模型上下文 | S2 | Fixed | [`ERR-008-internal-keys-leaked.md`](./ERR-008-internal-keys-leaked.md) |
+| ERR-009 | 函数名写错被当成「新增函数」静默追加 | S1 | Fixed | [`ERR-009-wrong-func-treated-as-add.md`](./ERR-009-wrong-func-treated-as-add.md) |
+| ERR-010 | `bad_source_retry` 的原因不回填，模型在同一个坑里重试 5 次 | S0 | Fixed | [`ERR-010-badsource-reason-not-fed-back.md`](./ERR-010-badsource-reason-not-fed-back.md) |
+| ERR-011 | `conftest.py` 缺失，约 14 次实验全部无效 | S1 | Fixed | [`ERR-011-conftest-missing.md`](./ERR-011-conftest-missing.md) |
+| ERR-012 | `store.bump()` 非原子，并发 40 次只记了 23 次 | S1 | Fixed | [`ERR-012-store-bump-race.md`](./ERR-012-store-bump-race.md) |
+| ERR-013 | 消融脚本硬编码函数名 + 正则 bug，伪造出「0/3」 | S0 | Fixed | [`ERR-013-ab-hardcoded-and-faked.md`](./ERR-013-ab-hardcoded-and-faked.md) |
+| ERR-014 | 60/60 被当成「稳定 100%」 | S2 | Open | [`ERR-014-100pct-called-stable.md`](./ERR-014-100pct-called-stable.md) |
+| ERR-015 | 测试里的断言是 `if False else True`，永远通过 | S0 | Fixed | [`ERR-015-tautological-assertion.md`](./ERR-015-tautological-assertion.md) |
+| ERR-016 | `tar --exclude='README.md'` 排除了所有目录的 README | S2 | Fixed | [`ERR-016-tar-exclude-overmatch.md`](./ERR-016-tar-exclude-overmatch.md) |
+| ERR-017 | 重构后所有「按模块名」的装置静默归零，其中一个还是守卫测试 | S1 | Fixed | [`ERR-017-rename-broke-name-checks.md`](./ERR-017-rename-broke-name-checks.md) |
+| ERR-018 | 「去掉 X」的配置写成了「换成 X」，矩阵结论方向相反 | S2 | Fixed | [`ERR-018-subtract-written-as-swap.md`](./ERR-018-subtract-written-as-swap.md) |
+| ERR-019 | 「十一项门禁」实际只有十道，README 和脚本注释都这么写 | S3 | Fixed | [`ERR-019-gate-count-mismatch.md`](./ERR-019-gate-count-mismatch.md) |
