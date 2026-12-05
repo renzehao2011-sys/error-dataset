@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 19 条。
+一行一条，按编号排。共 20 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -23,3 +23,4 @@
 | ERR-017 | 重构后所有「按模块名」的装置静默归零，其中一个还是守卫测试 | S1 | Fixed | [`ERR-017-rename-broke-name-checks.md`](./ERR-017-rename-broke-name-checks.md) |
 | ERR-018 | 「去掉 X」的配置写成了「换成 X」，矩阵结论方向相反 | S2 | Fixed | [`ERR-018-subtract-written-as-swap.md`](./ERR-018-subtract-written-as-swap.md) |
 | ERR-019 | 「十一项门禁」实际只有十道，README 和脚本注释都这么写 | S3 | Fixed | [`ERR-019-gate-count-mismatch.md`](./ERR-019-gate-count-mismatch.md) |
+| ERR-020 | 用 2 条金标判「参数测不出来」，并把结论写进不做清单 | S1 | Fixed | [`ERR-020-two-golden-judge-unmeasurable.md`](./ERR-020-two-golden-judge-unmeasurable.md) |
