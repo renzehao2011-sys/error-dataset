@@ -27,6 +27,16 @@
 | [014](./errors/ERR-014-100pct-called-stable.md) | 60/60 被当成「稳定 100%」 | S2 |
 | [015](./errors/ERR-015-tautological-assertion.md) | **测试断言是 `if False else True`，永远通过** | S0 |
 | [016](./errors/ERR-016-tar-exclude-overmatch.md) | `tar --exclude='README.md'` 排除了所有目录的 README | S2 |
+| [017](./errors/ERR-017-rename-broke-name-checks.md) | 重构后所有「按模块名」的装置静默归零 | S1 |
+| [018](./errors/ERR-018-subtract-written-as-swap.md) | 「去掉 X」写成了「换成 X」，结论方向相反 | S2 |
+| [019](./errors/ERR-019-gate-count-mismatch.md) | 「十一项门禁」实际只有十道 | S3 |
+| [020](./errors/ERR-020-two-golden-judge-unmeasurable.md) | 用 2 条金标判「参数测不出来」 | S1 |
+| [021](./errors/ERR-021-unclear-written-as-no-diff.md) | 把「结果不明确」写成「测不出来」 | S2 |
+| [022](./errors/ERR-022-self-audit-is-self-report.md) | 把「结构化自陈」当「自审查」，还配了假检查 | S1 |
+| [023](./errors/ERR-023-ledger-tokens-always-zero.md) | **账本字段恒为 0，三层各自静默丢失** | S0 |
+| [024](./errors/ERR-024-gate-wipes-production-db.md) | **每跑一次门禁就清空生产数据库** | S0 |
+| [025](./errors/ERR-025-pap-depends-on-experiments.md) | `step_run` 从第一天就 import 不了（依赖方向错一层） | S1 |
+| [026](./errors/ERR-026-dead-threshold-roi-reckless.md) | `roi_reckless: 2.0` 是死阈值，分支从不触发 | S2 |
 
 ### AI 协作陷阱（AI-PAT）
 
