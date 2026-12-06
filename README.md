@@ -37,6 +37,7 @@
 | [024](./errors/ERR-024-gate-wipes-production-db.md) | **每跑一次门禁就清空生产数据库** | S0 |
 | [025](./errors/ERR-025-pap-depends-on-experiments.md) | `step_run` 从第一天就 import 不了（依赖方向错一层） | S1 |
 | [026](./errors/ERR-026-dead-threshold-roi-reckless.md) | `roi_reckless: 2.0` 是死阈值，分支从不触发 | S2 |
+| [027](./errors/ERR-027-mut-cannot-target-methods.md) | `mut` 只支持模块级函数，改类方法必然失败 | S2 |
 
 ### AI 协作陷阱（AI-PAT）
 
