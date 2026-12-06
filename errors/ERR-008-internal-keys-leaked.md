@@ -17,7 +17,7 @@
 
 ## 预防
 - [ ] 内部状态一律 `__` 前缀，过滤时按前缀而非枚举
-- [ ] 自动化：`tests/test_context_hygiene.py::test_obs_has_no_internal_keys`
+- [x] 自动化：`tests/test_context_hygiene.py::test_obs_has_no_internal_keys`
 
 ## 现场
 `runner.py:179` · 相关：ERR-007

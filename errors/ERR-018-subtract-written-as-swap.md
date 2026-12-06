@@ -63,7 +63,7 @@ commit `ee5dbdf`。
 - [ ] **实验脚本里，减法的结果必须比基准小 —— 写成断言，不靠肉眼**：
       `assert kw 含 sections → len(out) <= len(base)`
 - [ ] 配置项名字里带「去/减/删」时，sections 必须是**基准段的真子集**，不能引入基准里没有的段
-- [ ] 能自动化吗：`section_sweep.py` 加 `--selfcheck`，跑前先验「所有减法组都更短」
+- [x] 能自动化吗：`section_sweep.py` 加 `--selfcheck`，跑前先验「所有减法组都更短」
 
 ## 现场
 

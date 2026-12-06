@@ -71,7 +71,7 @@ commit 见 `docs/TODO.md` 分叉 F。
 - [ ] **空集要当异常处理**：`assert not bad` 在 `bad` 为空时永远成立。
       任何「检查 + 空集」的组合，都要单独定义 `EMPTY` 并决定它的动作
 - [ ] **能力清单与红线检查分开**：红线缺一即红；能力没做完只显示，不阻断门禁
-- [ ] 能自动化吗：`tests/test_audit.py` 加一条「只写 G 和完成、不写 DONE → 不得 PROCEED」
+- [x] 能自动化吗：`tests/test_audit.py` 加一条「只写 G 和完成、不写 DONE → 不得 PROCEED」
 - [ ] **评审他人（或自己）对某能力的描述时，先要证据再认结论**
 
 ## 现场

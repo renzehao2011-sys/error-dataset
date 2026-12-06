@@ -19,7 +19,7 @@ README 0.31 写「金标 20 条：通过率 **65%**」，加粗当基线。
 
 ## 预防
 - [ ] 写任何通过率前，先问「n 是多少、跑了几次」
-- [ ] 自动化：`tools/lint_numbers.py`（已接进 run.sh）
+- [x] 自动化：`tools/lint_numbers.py`（已接进 run.sh）
 
 ## 现场
 `README.md` · 相关：ERR-003、AI-PAT-002

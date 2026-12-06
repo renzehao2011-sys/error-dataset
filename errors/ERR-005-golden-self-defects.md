@@ -22,7 +22,7 @@
 ## 预防
 - [ ] 新增金标前，先跑起始状态确认它**会挂**
 - [ ] 断言必须真跑一次，不心算
-- [ ] 自动化：`check_base_state.py` + `test_golden_health.py`（已接进 run.sh）
+- [x] 自动化：`check_base_state.py` + `test_golden_health.py`（已接进 run.sh）
 
 ## 现场
 `tools/check_base_state.py` · 相关：AI-PAT-002

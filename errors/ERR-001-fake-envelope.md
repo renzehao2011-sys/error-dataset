@@ -21,7 +21,7 @@ NOTE 从真实结果生成（`pipeline.py`），commit `4b1c8e0`
 
 ## 预防
 - [ ] 信封里任何断言，必须能指到同一轮的结构化字段
-- [ ] 自动化：`envelope.check_report()` 比对 NOTE 与 verify（已接进 tests）
+- [x] 自动化：`envelope.check_report()` 比对 NOTE 与 verify（已接进 tests）
 
 ## 现场
 `pipeline.py` · 相关：AI-PAT-003（静默降级）

@@ -51,7 +51,7 @@ README：
 
 - [ ] **凡是「N 项 / N 道 / N 条」这类计数，写的时候顺手 `grep -c` 数一遍**，
       并把这个数写进同一行旁边（`# 数：grep -c '^python3' run.sh`）
-- [ ] 能自动化吗：`lint_numbers.py` 加一条——从 `run.sh` 数出命令条数，
+- [x] 能自动化吗：`lint_numbers.py` 加一条——从 `run.sh` 数出命令条数，
       与 README「N 项门禁」标题比对，不等就红
 
 ## 现场

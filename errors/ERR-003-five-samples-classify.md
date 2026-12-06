@@ -20,7 +20,7 @@
 
 ## 预防
 - [ ] 写「稳定」二字前，先算「若 p=0.4，我这个样本量会看到什么」
-- [ ] 自动化：`golden/repeat.py` 输出双指标
+- [x] 自动化：`golden/repeat.py` 输出双指标
 
 ## 现场
 `golden/repeat.py` · 相关：ERR-002、AI-PAT-002

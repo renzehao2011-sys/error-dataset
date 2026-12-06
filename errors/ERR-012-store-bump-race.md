@@ -16,7 +16,7 @@
 
 ## 预防
 - [ ] 任何「读-改-写」的计数器必须是原子操作
-- [ ] 自动化：`experiments/concurrency_check.py` 两进程 40 次必须 40/40
+- [x] 自动化：`experiments/concurrency_check.py` 两进程 40 次必须 40/40
 
 ## 现场
 `store.py`

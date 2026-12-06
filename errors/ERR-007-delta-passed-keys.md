@@ -26,7 +26,7 @@ ctx_delta["delta"] = list(expand)    # ← list(dict) 拿到的是【键】
 
 ## 预防
 - [ ] 传递 dict 的「值集合」时，禁止用 `list(d)`，写 `[d[k] for k in d]`
-- [ ] 自动化：`tests/test_context_hygiene.py::test_delta_carries_body_not_key`
+- [x] 自动化：`tests/test_context_hygiene.py::test_delta_carries_body_not_key`
 
 ## 现场
 `runner.py:187` · 相关：ERR-008、AI-PAT-003

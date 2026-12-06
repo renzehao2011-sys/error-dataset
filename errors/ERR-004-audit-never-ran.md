@@ -16,7 +16,7 @@ PLAN.md 把「自审假阳性」标为已完成。脚本存在，`results/` 里*
 
 ## 预防
 - [ ] 任何「已完成」的脚本，必须能在 run.sh 里跑出产物
-- [ ] 自动化：`run.sh` 串起全部检查（已做）
+- [x] 自动化：`run.sh` 串起全部检查（已做）
 
 ## 现场
 `experiments/audit_fp.py` · `run.sh`
