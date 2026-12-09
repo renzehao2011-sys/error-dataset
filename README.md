@@ -38,6 +38,8 @@
 | [025](./errors/ERR-025-pap-depends-on-experiments.md) | `step_run` 从第一天就 import 不了（依赖方向错一层） | S1 |
 | [026](./errors/ERR-026-dead-threshold-roi-reckless.md) | `roi_reckless: 2.0` 是死阈值，分支从不触发 | S2 |
 | [027](./errors/ERR-027-mut-cannot-target-methods.md) | `mut` 只支持模块级函数，改类方法必然失败 | S2 |
+| [028](./errors/ERR-028-partial-path-patch.md) | 改动只覆盖部分出口，测试全绿但主路径一次没生效 | S1 |
+| [029](./errors/ERR-029-claims-id-race.md) | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 
