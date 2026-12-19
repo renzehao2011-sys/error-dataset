@@ -40,6 +40,7 @@
 | [027](./errors/ERR-027-mut-cannot-target-methods.md) | `mut` 只支持模块级函数，改类方法必然失败 | S2 |
 | [028](./errors/ERR-028-partial-path-patch.md) | 改动只覆盖部分出口，测试全绿但主路径一次没生效 | S1 |
 | [029](./errors/ERR-029-claims-id-race.md) | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 |
+| [030](./errors/ERR-030-pipeline-model-undefined-m.md) | `pipeline --model` 的 lambda 用了未定义变量 `m`，模型路径一跑就 NameError | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 
@@ -48,6 +49,8 @@
 | [001](./ai-patterns/AI-PAT-001-cannot-means-incapable.md) | **把「代码写错」说成「能力不行/无法实现」** | 致命 |
 | [002](./ai-patterns/AI-PAT-002-one-observation-as-conclusion.md) | 把一次观测当成结论 | 严重 |
 | [003](./ai-patterns/AI-PAT-003-silent-degradation.md) | 改了但没改对，日志却一切正常 | 致命 |
+| [006](./ai-patterns/AI-PAT-006-skip-requirements.md) | **跳过需求分析，直接给「简化版方案」** | 致命 |
+| [007](./ai-patterns/AI-PAT-007-tool-reports-success-without-output.md) | 装置「报成功」不等于装置「做了事」——产出数量才是证据 | 致命 |
 
 ### 决策（ADR）
 

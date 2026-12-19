@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 22 条。
+一行一条，按编号排。共 30 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -26,3 +26,11 @@
 | ERR-020 | 用 2 条金标判「参数测不出来」，并把结论写进不做清单 | S1 | Fixed | [`ERR-020-two-golden-judge-unmeasurable.md`](./ERR-020-two-golden-judge-unmeasurable.md) |
 | ERR-021 | 把「结果不明确」写成「测不出来」，且数字无留档 | S2 | Fixed | [`ERR-021-unclear-written-as-no-diff.md`](./ERR-021-unclear-written-as-no-diff.md) |
 | ERR-022 | 把「结构化自陈」当成「自审查」，还配了一条假检查 | S1 | Mitigated | [`ERR-022-self-audit-is-self-report.md`](./ERR-022-self-audit-is-self-report.md) |
+| ERR-023 | 账本字段恒为 0，三层各自静默丢失 | S0 | Fixed | [`ERR-023-ledger-tokens-always-zero.md`](./ERR-023-ledger-tokens-always-zero.md) |
+| ERR-024 | 每跑一次门禁就清空生产数据库 | S0 | Fixed | [`ERR-024-gate-wipes-production-db.md`](./ERR-024-gate-wipes-production-db.md) |
+| ERR-025 | `step_run` 从第一天就 import 不了（依赖方向错一层） | S1 | Fixed | [`ERR-025-pap-depends-on-experiments.md`](./ERR-025-pap-depends-on-experiments.md) |
+| ERR-026 | `roi_reckless: 2.0` 是死阈值，分支从不触发 | S2 | Disclosed | [`ERR-026-dead-threshold-roi-reckless.md`](./ERR-026-dead-threshold-roi-reckless.md) |
+| ERR-027 | `mut` 只支持模块级函数，改类方法必然失败 | S2 | Disclosed | [`ERR-027-mut-cannot-target-methods.md`](./ERR-027-mut-cannot-target-methods.md) |
+| ERR-028 | 改动只覆盖部分出口，测试全绿但主路径一次没生效 | S1 | Fixed | [`ERR-028-partial-path-patch.md`](./ERR-028-partial-path-patch.md) |
+| ERR-029 | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 | Fixed | [`ERR-029-claims-id-race.md`](./ERR-029-claims-id-race.md) |
+| ERR-030 | `pipeline --model` 的 lambda 用了未定义变量 `m`，模型路径一跑就 NameError | S1 | Fixed | [`ERR-030-pipeline-model-undefined-m.md`](./ERR-030-pipeline-model-undefined-m.md) |

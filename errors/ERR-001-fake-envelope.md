@@ -21,7 +21,9 @@ NOTE 从真实结果生成（`pipeline.py`），commit `4b1c8e0`
 
 ## 预防
 - [ ] 信封里任何断言，必须能指到同一轮的结构化字段
-- [x] 自动化：`envelope.check_report()` 比对 NOTE 与 verify（已接进 tests）
+- [x] 自动化：`tests/test_pipeline_note_truth.py::test_pipeline_note_carries_verdict_not_wishful_success`
+      —— 假模型让 pipeline 走真实运行路径，verify=FAIL 时断言 NOTE 含本轮 verify、不含「全绿」
+      （2026-12-18 更正：原写的 `envelope.check_report()` 实际查报告四键，不是 NOTE↔verify；真正的测试已补）
 
 ## 现场
 `pipeline.py` · 相关：AI-PAT-003（静默降级）

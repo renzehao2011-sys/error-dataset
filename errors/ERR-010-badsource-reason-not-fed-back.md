@@ -17,7 +17,8 @@
 
 ## 预防
 - [ ] 任何 retry 信号必须携带原因，否则等于让模型盲猜
-- [x] 自动化：`tests` 里断言重试轮次的 user 段含 `error=`
+- [x] 自动化：`tests/test_context_hygiene.py::test_retry_carries_error_reason`
+      —— 第一轮改签名触发 bad_source_retry，断言下一轮 user 含 `error=` 且给出具体原因
 
 ## 现场
 `runner.py:194` · 相关：ERR-009

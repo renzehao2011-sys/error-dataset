@@ -87,8 +87,8 @@ def _finish(root: Path, res: "Result") -> "Result":
 - [x] 改 `drive()` 这类多出口函数时，先 `grep -c "return res"` 看有几处
 - [x] 收尾逻辑用 `_finish()` 包装，而不是在每个出口手动加
 - [x] 新增字段必须有**真跑一次**的验证，不能只有单元测试和 demo
-- [ ] 门禁层面：`tests/` 里加一条 —— 给 `Result` 加新字段后，
-      跑一次最小真任务并断言字段非空。**这条没做**（会产生模型调用，不适合进门禁）
+- [x] 出口回归：`tests/test_runner_py_mut.py::test_success_path_returns_code_hash`
+      —— 用注入的 call 跑一次最小任务（不调真模型），PASS 后断言 code_hash 非空
 
 ## 与既有错误的关系
 
