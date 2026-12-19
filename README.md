@@ -41,6 +41,7 @@
 | [028](./errors/ERR-028-partial-path-patch.md) | 改动只覆盖部分出口，测试全绿但主路径一次没生效 | S1 |
 | [029](./errors/ERR-029-claims-id-race.md) | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 |
 | [030](./errors/ERR-030-pipeline-model-undefined-m.md) | `pipeline --model` 的 lambda 用了未定义变量 `m`，模型路径一跑就 NameError | S1 |
+| [031](./errors/ERR-031-repeat-undefined-task.md) | `golden/repeat.py` 的 `once()` 里 `task` 未定义，重复度量一跑就 NameError | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 

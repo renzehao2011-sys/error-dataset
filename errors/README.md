@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 30 条。
+一行一条，按编号排。共 31 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -34,3 +34,4 @@
 | ERR-028 | 改动只覆盖部分出口，测试全绿但主路径一次没生效 | S1 | Fixed | [`ERR-028-partial-path-patch.md`](./ERR-028-partial-path-patch.md) |
 | ERR-029 | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 | Fixed | [`ERR-029-claims-id-race.md`](./ERR-029-claims-id-race.md) |
 | ERR-030 | `pipeline --model` 的 lambda 用了未定义变量 `m`，模型路径一跑就 NameError | S1 | Fixed | [`ERR-030-pipeline-model-undefined-m.md`](./ERR-030-pipeline-model-undefined-m.md) |
+| ERR-031 | `golden/repeat.py` 的 `once()` 里 `task` 未定义，重复度量一跑就 NameError | S1 | Fixed | [`ERR-031-repeat-undefined-task.md`](./ERR-031-repeat-undefined-task.md) |
