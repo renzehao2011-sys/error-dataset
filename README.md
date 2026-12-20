@@ -42,6 +42,11 @@
 | [029](./errors/ERR-029-claims-id-race.md) | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 |
 | [030](./errors/ERR-030-pipeline-model-undefined-m.md) | `pipeline --model` 的 lambda 用了未定义变量 `m`，模型路径一跑就 NameError | S1 |
 | [031](./errors/ERR-031-repeat-undefined-task.md) | `golden/repeat.py` 的 `once()` 里 `task` 未定义，重复度量一跑就 NameError | S1 |
+| [032](./errors/ERR-032-warn-tautology.md) | 多 done_when 下“NOW 只映射 1 条”恒真，T19 每个正常任务都报 WARN | S2 |
+| [033](./errors/ERR-033-threshold-never-resets.md) | 达到阈值后永久为真：预算预警按 plan revision 重报、DecisionGate progress 每步重验 | S2 |
+| [034](./errors/ERR-034-now-mismatch-terminal-gap.md) | T19 的 NOW 取值和 driver 不一致且全 done 跳过终态，可能误判或漏检 | S1 |
+| [035](./errors/ERR-035-approved-sync-human-deadend.md) | T19 的 approved 同步信任当前 plan，手工改动绕过审批；HUMAN 无恢复出口 | S1 |
+| [036](./errors/ERR-036-declared-tier-triggers-unwired.md) | 分档触发条件声明了但没接线：O4 key-node 与 DecisionGate milestone/budget 不可达 | S2 |
 
 ### AI 协作陷阱（AI-PAT）
 

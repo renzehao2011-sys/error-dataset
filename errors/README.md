@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 31 条。
+一行一条，按编号排。共 36 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -35,3 +35,8 @@
 | ERR-029 | `claims.append` 拼 id 是 read-then-write，并发静默丢一半 | S1 | Fixed | [`ERR-029-claims-id-race.md`](./ERR-029-claims-id-race.md) |
 | ERR-030 | `pipeline --model` 的 lambda 用了未定义变量 `m`，模型路径一跑就 NameError | S1 | Fixed | [`ERR-030-pipeline-model-undefined-m.md`](./ERR-030-pipeline-model-undefined-m.md) |
 | ERR-031 | `golden/repeat.py` 的 `once()` 里 `task` 未定义，重复度量一跑就 NameError | S1 | Fixed | [`ERR-031-repeat-undefined-task.md`](./ERR-031-repeat-undefined-task.md) |
+| ERR-032 | 多 done_when 下“NOW 只映射 1 条”恒真，T19 每个正常任务都报 WARN | S2 | Fixed | [`ERR-032-warn-tautology.md`](./ERR-032-warn-tautology.md) |
+| ERR-033 | 达到阈值后永久为真：预算预警按 plan revision 重报、DecisionGate progress 每步重验 | S2 | Fixed | [`ERR-033-threshold-never-resets.md`](./ERR-033-threshold-never-resets.md) |
+| ERR-034 | T19 的 NOW 取值和 driver 不一致且全 done 跳过终态，可能误判 unmapped 或漏掉结束空档 | S1 | Fixed | [`ERR-034-now-mismatch-terminal-gap.md`](./ERR-034-now-mismatch-terminal-gap.md) |
+| ERR-035 | T19 已批准 done_when 同步信任当前 plan，手工改动可绕过审批；HUMAN 阻断没有恢复出口 | S1 | Fixed | [`ERR-035-approved-sync-human-deadend.md`](./ERR-035-approved-sync-human-deadend.md) |
+| ERR-036 | 分档触发条件声明了但没接线：O4 key-node triggers 与 DecisionGate milestone/budget 不可达 | S2 | Open | [`ERR-036-declared-tier-triggers-unwired.md`](./ERR-036-declared-tier-triggers-unwired.md) |
