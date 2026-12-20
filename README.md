@@ -5,6 +5,15 @@
 - 规范：[`SPEC.md`](./SPEC.md)
 - 模板：[`templates/`](./templates/)
 
+## 门禁
+
+```bash
+./run.sh
+```
+
+检查 ERR 条目的编号/文件格式、日期/级别/状态/模块、必要章节，以及
+`README.md` / `errors/README.md` 索引是否同步；不调用任何模型。
+
 ## 索引
 
 ### 错误（ERR）
