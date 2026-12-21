@@ -53,3 +53,9 @@ Expecting ',' delimiter
 **后续修复（2026-12-21）**：`t15_runtime.ask` 对
 `QuestionerOutputError` 做最多 2 次尝试（只重试格式错误，不吞掉坏输出）；
 两次都失败才抛出。补充了“一次失败后成功”和“两次都失败必须报错”的测试。
+
+
+**后续增强（2026-12-21）**：重试上限从 2 次提高到 4 次；agent-pap questioner
+系统/用户提示强化为“单个合法 JSON 对象，不要 Markdown/代码块/尾随文字/
+尾随逗号，双引号必须转义，无问题也必须返回 {"ambiguity":[]}”（commit
+`b9eabc0`）。

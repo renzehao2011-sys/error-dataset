@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 48 条。
+一行一条，按编号排。共 49 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -52,3 +52,4 @@
 | ERR-046 | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 | Fixed | [`ERR-046-questioner-invalid-json-aborts.md`](./ERR-046-questioner-invalid-json-aborts.md) |
 | ERR-047 | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 | Mitigated | [`ERR-047-planner-drops-acceptance-contract.md`](./ERR-047-planner-drops-acceptance-contract.md) |
 | ERR-048 | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK | S1 | Fixed | [`ERR-048-executor-picks-first-test.md`](./ERR-048-executor-picks-first-test.md) |
+| ERR-049 | planner 返回非法 JSON 直接让 prepare 失败，没有重试 | S1 | Fixed | [`ERR-049-planner-invalid-json-aborts.md`](./ERR-049-planner-invalid-json-aborts.md) |

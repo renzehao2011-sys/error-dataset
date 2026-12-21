@@ -94,3 +94,4 @@
 | [046](./errors/ERR-046-questioner-invalid-json-aborts.md) | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 |
 | [047](./errors/ERR-047-planner-drops-acceptance-contract.md) | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 |
 | [048](./errors/ERR-048-executor-picks-first-test.md) | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK | S1 |
+| [049](./errors/ERR-049-planner-invalid-json-aborts.md) | planner 返回非法 JSON 直接让 prepare 失败，没有重试 | S1 |
