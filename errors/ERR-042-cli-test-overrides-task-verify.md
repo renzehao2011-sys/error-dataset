@@ -1,6 +1,6 @@
 # ERR-042：T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试
 
-- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Open
+- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：T15 executor/CLI / `pap-longrun/agent_pap_executor.py`、`t15_cli.py`
 
 ## 现象（贴原文，别总结）
@@ -46,3 +46,8 @@ T15 侧应增加：多任务计划下禁止/警告全局 `--test` 与 task.verif
 `agent_pap_executor.py:77-90`（test_path 优先）、`t15_cli.py:48`（--test）·
 R2 对照日志 `/tmp/agent-pap-r2-t15d.log` 与 `/tmp/agent-pap-r2-t15f.log`
 相关：ERR-041
+
+
+**后续修复（2026-12-21）**：`t15_cli` 在 prepare 后检查全局 `--test` 与每个
+任务的 verify；冲突则返回 2；`agent_pap_executor` 在 executor 内也拒绝静态
+test_path 与 task.verify 冲突（ValueError）。新增 CLI/executor 回归测试。

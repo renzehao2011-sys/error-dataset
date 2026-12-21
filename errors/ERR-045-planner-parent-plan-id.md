@@ -1,6 +1,6 @@
 # ERR-045：T15 初始 planner 把 task.parent 设成 plan_id，prepare 直接抛 traceback
 
-- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Open
+- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：T15 初始规划 / `t15_driver.py`、`plan_state.py`
 
 ## 现象（贴原文，别总结）
@@ -47,3 +47,9 @@ T15 没有做结构规范化或友好拒绝，CLI 直接打印 traceback，任�
 `t15_driver.py:638`（`_plan_from_draft`）、`plan_state.py:110`
 （`validate_plan`）· T15 运行日志 `/tmp/agent-pap-r2-t15k.log`
 相关：ERR-041、ERR-043、ERR-044
+
+
+**后续修复（2026-12-21）**：`T15Driver._plan_from_draft` 把
+`parent == draft.plan_id` 规范化为根 `""`；其它未知 parent 抛 DriverError；
+`t15_cli` 捕获 DriverError/ValueError 并打印 `prepare failed:` 返回 2。
+新增规范化、未知 parent、CLI 失败处理测试。
