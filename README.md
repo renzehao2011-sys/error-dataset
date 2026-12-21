@@ -61,6 +61,7 @@
 | [039](./errors/ERR-039-missing-tool-prune-rows.md) | README 四档工具剪枝表有两行找不到原始数据，却当成单调证据 | S2 |
 | [040](./errors/ERR-040-selected-equals-core.md) | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 |
 | [041](./errors/ERR-041-limit-semantics-ambiguity.md) | R2 验收任务没定义 limit 语义，T15 实现成“额外工具数上限”而失败 | S2 |
+| [042](./errors/ERR-042-cli-test-overrides-task-verify.md) | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 

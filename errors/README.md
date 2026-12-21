@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 41 条。
+一行一条，按编号排。共 42 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -45,3 +45,4 @@
 | ERR-039 | README 四档工具剪枝表有两行找不到原始数据，却当成单调证据 | S2 | Mitigated | [`ERR-039-missing-tool-prune-rows.md`](./ERR-039-missing-tool-prune-rows.md) |
 | ERR-040 | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 | Open | [`ERR-040-selected-equals-core.md`](./ERR-040-selected-equals-core.md) |
 | ERR-041 | R2 验收任务没定义 limit 语义，T15 实现成“额外工具数上限”而失败 | S2 | Mitigated | [`ERR-041-limit-semantics-ambiguity.md`](./ERR-041-limit-semantics-ambiguity.md) |
+| ERR-042 | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 | Open | [`ERR-042-cli-test-overrides-task-verify.md`](./ERR-042-cli-test-overrides-task-verify.md) |
