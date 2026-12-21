@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 46 条。
+一行一条，按编号排。共 47 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -45,8 +45,9 @@
 | ERR-039 | README 四档工具剪枝表有两行找不到原始数据，却当成单调证据 | S2 | Mitigated | [`ERR-039-missing-tool-prune-rows.md`](./ERR-039-missing-tool-prune-rows.md) |
 | ERR-040 | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 | Open | [`ERR-040-selected-equals-core.md`](./ERR-040-selected-equals-core.md) |
 | ERR-041 | R2 验收任务没定义 limit 语义，T15 实现成“额外工具数上限”而失败 | S2 | Mitigated | [`ERR-041-limit-semantics-ambiguity.md`](./ERR-041-limit-semantics-ambiguity.md) |
-| ERR-042 | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 | Open | [`ERR-042-cli-test-overrides-task-verify.md`](./ERR-042-cli-test-overrides-task-verify.md) |
+| ERR-042 | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 | Fixed | [`ERR-042-cli-test-overrides-task-verify.md`](./ERR-042-cli-test-overrides-task-verify.md) |
 | ERR-043 | compiler 把代码 verify 和“永不删除”误判成 verify/L2，T15 6 次 mutate 全不落盘 | S1 | Fixed | [`ERR-043-compiler-false-positive-l2.md`](./ERR-043-compiler-false-positive-l2.md) |
 | ERR-044 | R2 验收测试依赖未写进任务契约的内部 helper，T15 实现成另一套接口 | S2 | Mitigated | [`ERR-044-hidden-experiment-helper-contract.md`](./ERR-044-hidden-experiment-helper-contract.md) |
-| ERR-045 | T15 初始 planner 把 task.parent 设成 plan_id，prepare 直接抛 traceback | S1 | Open | [`ERR-045-planner-parent-plan-id.md`](./ERR-045-planner-parent-plan-id.md) |
-| ERR-046 | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 | Open | [`ERR-046-questioner-invalid-json-aborts.md`](./ERR-046-questioner-invalid-json-aborts.md) |
+| ERR-045 | T15 初始 planner 把 task.parent 设成 plan_id，prepare 直接抛 traceback | S1 | Fixed | [`ERR-045-planner-parent-plan-id.md`](./ERR-045-planner-parent-plan-id.md) |
+| ERR-046 | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 | Fixed | [`ERR-046-questioner-invalid-json-aborts.md`](./ERR-046-questioner-invalid-json-aborts.md) |
+| ERR-047 | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 | Open | [`ERR-047-planner-drops-acceptance-contract.md`](./ERR-047-planner-drops-acceptance-contract.md) |

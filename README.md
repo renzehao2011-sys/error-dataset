@@ -92,3 +92,4 @@
 判据只有一条：**能不能指出「改了哪一行会让它变成能」？**
 指得出 → 是 bug。指不出且有不做的证据 → 才可能是边界。
 | [046](./errors/ERR-046-questioner-invalid-json-aborts.md) | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 |
+| [047](./errors/ERR-047-planner-drops-acceptance-contract.md) | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 |
