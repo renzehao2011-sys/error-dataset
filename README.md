@@ -95,3 +95,7 @@
 | [047](./errors/ERR-047-planner-drops-acceptance-contract.md) | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 |
 | [048](./errors/ERR-048-executor-picks-first-test.md) | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK | S1 |
 | [049](./errors/ERR-049-planner-invalid-json-aborts.md) | planner 返回非法 JSON 直接让 prepare 失败，没有重试 | S1 |
+| [050](./errors/ERR-050-fix-probe-same-condition-and-vlean-mislabel.md) | fix_probe 的 V2/V3 同条件却写成 705B→686B 提升；686B v_lean 未测 | S2 |
+| [051](./errors/ERR-051-output-optimisation-claims-without-raw-data.md) | 输出优化的结构合规/多轮 drift 无脚本和原始数据 | S2 |
+| [052](./errors/ERR-052-envelope-report-parsed-away-and-not-validated.md) | 四条报告 parse 丢弃、emit/check 未校验四段齐全与分区顺序 | S2 |
+| [053](./errors/ERR-053-readme-test-count-492-wrong.md) | README 测试数误写 492，实际 490，门禁变红 | S3 |
