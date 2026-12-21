@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 44 条。
+一行一条，按编号排。共 45 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -48,3 +48,4 @@
 | ERR-042 | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 | Open | [`ERR-042-cli-test-overrides-task-verify.md`](./ERR-042-cli-test-overrides-task-verify.md) |
 | ERR-043 | compiler 把代码 verify 和“永不删除”误判成 verify/L2，T15 6 次 mutate 全不落盘 | S1 | Fixed | [`ERR-043-compiler-false-positive-l2.md`](./ERR-043-compiler-false-positive-l2.md) |
 | ERR-044 | R2 验收测试依赖未写进任务契约的内部 helper，T15 实现成另一套接口 | S2 | Mitigated | [`ERR-044-hidden-experiment-helper-contract.md`](./ERR-044-hidden-experiment-helper-contract.md) |
+| ERR-045 | T15 初始 planner 把 task.parent 设成 plan_id，prepare 直接抛 traceback | S1 | Open | [`ERR-045-planner-parent-plan-id.md`](./ERR-045-planner-parent-plan-id.md) |

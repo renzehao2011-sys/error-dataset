@@ -64,6 +64,7 @@
 | [042](./errors/ERR-042-cli-test-overrides-task-verify.md) | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 |
 | [043](./errors/ERR-043-compiler-false-positive-l2.md) | compiler 把代码 verify 和“永不删除”误判成 verify/L2，T15 6 次 mutate 全不落盘 | S1 |
 | [044](./errors/ERR-044-hidden-experiment-helper-contract.md) | R2 验收测试依赖未写进任务契约的内部 helper，T15 实现成另一套接口 | S2 |
+| [045](./errors/ERR-045-planner-parent-plan-id.md) | T15 初始 planner 把 task.parent 设成 plan_id，prepare 直接抛 traceback | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 

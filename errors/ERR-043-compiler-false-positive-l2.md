@@ -41,6 +41,8 @@ T15 连续 6 次 `mutate` 后 `E_MAX_TURNS/E1`，而目标文件没有 diff，
   intent、否定删除不判 L2、真实删除仍 L2；
 - agent-pap commit `dccb751`，并同步 pap-longrun 的 vendored submodule；
 - 修复后 T15 的 T1 能 `mutate` 并通过 `tests/test_select_tools.py`。
+- 后续又发现“未被修改或删除”这类句内否定仍被误判；已改为按标点分句检查
+  否定前缀，真实删除仍 L2（commit `045f32b`）。
 
 ## 预防
 
