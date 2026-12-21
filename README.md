@@ -56,6 +56,11 @@
 | [034](./errors/ERR-034-now-mismatch-terminal-gap.md) | T19 的 NOW 取值和 driver 不一致且全 done 跳过终态，可能误判或漏检 | S1 |
 | [035](./errors/ERR-035-approved-sync-human-deadend.md) | T19 的 approved 同步信任当前 plan，手工改动绕过审批；HUMAN 无恢复出口 | S1 |
 | [036](./errors/ERR-036-declared-tier-triggers-unwired.md) | 分档触发条件声明了但没接线：O4 key-node 与 DecisionGate milestone/budget 不可达 | S2 |
+| [037](./errors/ERR-037-per-task-allowlist-unwired.md) | run_task 声称按任务收窄 allowlist，但 Worker 一直只用全局 ALLOW | S1 |
+| [038](./errors/ERR-038-vendored-submodule-stale.md) | T27 只改 agent-pap 仓库，T15 用 vendored submodule 仍未生效 | S2 |
+| [039](./errors/ERR-039-missing-tool-prune-rows.md) | README 四档工具剪枝表有两行找不到原始数据，却当成单调证据 | S2 |
+| [040](./errors/ERR-040-selected-equals-core.md) | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 |
+| [041](./errors/ERR-041-limit-semantics-ambiguity.md) | R2 验收任务没定义 limit 语义，T15 实现成“额外工具数上限”而失败 | S2 |
 
 ### AI 协作陷阱（AI-PAT）
 

@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 36 条。
+一行一条，按编号排。共 41 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -40,3 +40,8 @@
 | ERR-034 | T19 的 NOW 取值和 driver 不一致且全 done 跳过终态，可能误判 unmapped 或漏掉结束空档 | S1 | Fixed | [`ERR-034-now-mismatch-terminal-gap.md`](./ERR-034-now-mismatch-terminal-gap.md) |
 | ERR-035 | T19 已批准 done_when 同步信任当前 plan，手工改动可绕过审批；HUMAN 阻断没有恢复出口 | S1 | Fixed | [`ERR-035-approved-sync-human-deadend.md`](./ERR-035-approved-sync-human-deadend.md) |
 | ERR-036 | 分档触发条件声明了但没接线：O4 key-node triggers 与 DecisionGate milestone/budget 不可达 | S2 | Open | [`ERR-036-declared-tier-triggers-unwired.md`](./ERR-036-declared-tier-triggers-unwired.md) |
+| ERR-037 | run_task 声称按任务收窄 allowlist，但 Worker 一直只用全局 ALLOW | S1 | Fixed | [`ERR-037-per-task-allowlist-unwired.md`](./ERR-037-per-task-allowlist-unwired.md) |
+| ERR-038 | T27 只改 agent-pap 仓库，T15 用 vendored submodule 仍未生效 | S2 | Fixed | [`ERR-038-vendored-submodule-stale.md`](./ERR-038-vendored-submodule-stale.md) |
+| ERR-039 | README 四档工具剪枝表有两行找不到原始数据，却当成单调证据 | S2 | Mitigated | [`ERR-039-missing-tool-prune-rows.md`](./ERR-039-missing-tool-prune-rows.md) |
+| ERR-040 | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 | Open | [`ERR-040-selected-equals-core.md`](./ERR-040-selected-equals-core.md) |
+| ERR-041 | R2 验收任务没定义 limit 语义，T15 实现成“额外工具数上限”而失败 | S2 | Mitigated | [`ERR-041-limit-semantics-ambiguity.md`](./ERR-041-limit-semantics-ambiguity.md) |
