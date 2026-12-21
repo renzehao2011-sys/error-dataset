@@ -1,6 +1,6 @@
 # ERR-047：T15 planner 丢掉了原始任务里的验收标签/字段，executor 看不到完整契约
 
-- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Open
+- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Mitigated
 - **模块**：T15 初始规划 / planner_adapter、t15_driver
 
 ## 现象（贴原文，别总结）
@@ -60,3 +60,8 @@ T1 已能通过（select_with_core 实现正确），但 T2 无法看到原始�
 T15 运行日志 `/tmp/agent-pap-r2-t15n.log`（planner 输出的 T2 done_when 与
 测试失败）· `planner_adapter.py`/`t15_driver.py:683`（executor 请求构造）
 相关：ERR-044、ERR-041、ERR-046
+
+
+**后续实现（2026-12-21）**：plan.events 保存原始任务，StepRequest 的
+`source_task` 传入 executor；planner prompt 要求保留精确验收字段，并增加
+initial/short planner 的无效 JSON 一次重试。仍待真实 T15 R2 跑通验证。
