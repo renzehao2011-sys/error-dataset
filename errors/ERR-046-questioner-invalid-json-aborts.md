@@ -1,6 +1,6 @@
 # ERR-046：questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级
 
-- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Open
+- **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：T15 初始规划 / agent-pap questioner、`planning_loop.py`、`t15_cli.py`
 
 ## 现象（贴原文，别总结）
@@ -48,3 +48,8 @@ Expecting ',' delimiter
 `vendor/agent-pap/pap/questioner.py:34-56`、
 `planning_loop.py:124`、T15 日志 `/tmp/agent-pap-r2-t15i.log` 与
 `/tmp/agent-pap-r2-t15l.log` · 相关：ERR-045
+
+
+**后续修复（2026-12-21）**：`t15_runtime.ask` 对
+`QuestionerOutputError` 做最多 2 次尝试（只重试格式错误，不吞掉坏输出）；
+两次都失败才抛出。补充了“一次失败后成功”和“两次都失败必须报错”的测试。
