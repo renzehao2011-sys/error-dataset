@@ -43,7 +43,7 @@
 | ERR-037 | run_task 声称按任务收窄 allowlist，但 Worker 一直只用全局 ALLOW | S1 | Fixed | [`ERR-037-per-task-allowlist-unwired.md`](./ERR-037-per-task-allowlist-unwired.md) |
 | ERR-038 | T27 只改 agent-pap 仓库，T15 用 vendored submodule 仍未生效 | S2 | Fixed | [`ERR-038-vendored-submodule-stale.md`](./ERR-038-vendored-submodule-stale.md) |
 | ERR-039 | README 四档工具剪枝表有两行找不到原始数据，却当成单调证据 | S2 | Mitigated | [`ERR-039-missing-tool-prune-rows.md`](./ERR-039-missing-tool-prune-rows.md) |
-| ERR-040 | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 | Open | [`ERR-040-selected-equals-core.md`](./ERR-040-selected-equals-core.md) |
+| ERR-040 | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 | S2 | Mitigated | [`ERR-040-selected-equals-core.md`](./ERR-040-selected-equals-core.md) |
 | ERR-041 | R2 验收任务没定义 limit 语义，T15 实现成“额外工具数上限”而失败 | S2 | Mitigated | [`ERR-041-limit-semantics-ambiguity.md`](./ERR-041-limit-semantics-ambiguity.md) |
 | ERR-042 | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 | S1 | Fixed | [`ERR-042-cli-test-overrides-task-verify.md`](./ERR-042-cli-test-overrides-task-verify.md) |
 | ERR-043 | compiler 把代码 verify 和“永不删除”误判成 verify/L2，T15 6 次 mutate 全不落盘 | S1 | Fixed | [`ERR-043-compiler-false-positive-l2.md`](./ERR-043-compiler-false-positive-l2.md) |

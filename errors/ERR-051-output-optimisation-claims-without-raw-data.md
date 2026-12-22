@@ -34,7 +34,7 @@ user 末尾，未走 `envelope.parse/check`。
 - 2026-12-22 第二轮补 `experiments/r1_output_recheck.py`：60 calls，
   A/B tokens 中位 1544/1676（+8.6%）、PASS 13/30 vs 14/30；B 的 parse/check
   28/30、NOTE 最大 60；旧 +33.5% 与“结构合规 3/3”未复现；
-- 状态 Mitigated：单轮结构合规已有新原始数据，真实多轮 drift 实验仍未重跑。
+- 状态 Mitigated：单轮结构合规已有 R1 新原始数据；2026-12-22 后续 R1b 多轮 drift 已跑 31 calls 并落盘（`r1b_multiturn_drift.json`）。旧 +33.5% 与“结构合规 3/3”未复现，README 仍保留旧口径行但已标注为旧结果。
 
 ## 预防
 

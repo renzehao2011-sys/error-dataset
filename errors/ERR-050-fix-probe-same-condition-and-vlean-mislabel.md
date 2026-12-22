@@ -1,6 +1,6 @@
 # ERR-050：fix_probe 的 V2/V3 是同一条件，却写成 705B→686B 的提升，并把 686B 记成 3/3
 
-- **日期**：2026-12-22 ｜ **级别**：S2 ｜ **状态**：Fixed
+- **日期**：2026-12-22 ｜ **级别**：S2 ｜ **状态**：Mitigated
 - **模块**：agent-pap Prompt 优化 / `experiments/fix_probe.py`、`docs/*`、`protocol/v1.yaml`
 
 ## 现象（贴原文，别总结）
@@ -54,3 +54,9 @@ V3=3/3；当前 686B 的 `v_lean` 槽体不在任何一条 `fix_probe` 条件里
 `experiments/v_lean_runner_review.py`、`experiments/results/v_lean_runner_review.json`、
 `agent-pap/docs/EARLY_OPTIMIZATION_AUDIT.md`、`pap-longrun/docs/V_LEAN_AUDIT.md`
 相关：ERR-039、ERR-051
+
+
+**2026-12-23 复核补充**：当年结论错误、文档修正与 runner 对照成立；但
+`experiments/fix_probe.py` 仍保留 V2/V3 两个标签（当前仍生成同一 705B 文本，
+未加“输入必须不同”的断言）。因此状态从 Fixed 调为 Mitigated：错误宣称已清，
+实验脚本的防复现问题仍在。

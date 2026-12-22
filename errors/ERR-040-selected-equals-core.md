@@ -1,6 +1,6 @@
 # ERR-040：R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择
 
-- **日期**：2026-12-21 ｜ **级别**：S2 ｜ **状态**：Open
+- **日期**：2026-12-21 ｜ **级别**：S2 ｜ **状态**：Mitigated
 - **模块**：agent-pap R2 工具剪枝复核 / `experiments/tool_prune.py`
 
 ## 现象（贴原文，别总结）
@@ -50,3 +50,10 @@ selected     3 tools   30/30
 `experiments/results/tool_prune_recheck.json`（90 rows）、
 `docs/TOOL_PRUNING_RECHECK.md:6` · commit `c3a0a6c`
 相关：ERR-039、ERR-041、ERR-026
+
+
+**2026-12-23 复核补充**：后续已做 R2-ext（3 个带
+`sql_query`/`notify`/`git_commit` 触发词的任务，45 calls），`selected` 不再等于
+`core`；full/core/selected = 14/15、15/15、13/15，文本工具表没有显示收益。
+原始 90 calls 的边界仍然成立，但后续实验已给出核心外触发数据；错误集状态
+从 Open 改为 Mitigated。
