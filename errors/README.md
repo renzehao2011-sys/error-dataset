@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 53 条。
+一行一条，按编号排。共 54 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -57,3 +57,4 @@
 | ERR-051 | 输出优化的结构合规 3/3 / 多轮 drift 0 没有脚本和原始数据 | S2 | Mitigated | [`ERR-051-output-optimisation-claims-without-raw-data.md`](./ERR-051-output-optimisation-claims-without-raw-data.md) |
 | ERR-052 | 四条报告 emit 得出但 parse 丢弃，四段齐全/分区顺序也未校验 | S2 | Fixed | [`ERR-052-envelope-report-parsed-away-and-not-validated.md`](./ERR-052-envelope-report-parsed-away-and-not-validated.md) |
 | ERR-053 | T30 把 README 测试数改成 492，实际 490，门禁变红 | S3 | Fixed | [`ERR-053-readme-test-count-492-wrong.md`](./ERR-053-readme-test-count-492-wrong.md) |
+| ERR-054 | 代码块放在 NOTE 后被并进 NOTE，runner 又不走 check，NOTE 上限失效 | S2 | Fixed | [`ERR-054-code-after-note-bypasses-note-limit.md`](./ERR-054-code-after-note-bypasses-note-limit.md) |

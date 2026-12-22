@@ -1,6 +1,6 @@
 # ERR-050：fix_probe 的 V2/V3 是同一条件，却写成 705B→686B 的提升，并把 686B 记成 3/3
 
-- **日期**：2026-12-22 ｜ **级别**：S2 ｜ **状态**：Mitigated
+- **日期**：2026-12-22 ｜ **级别**：S2 ｜ **状态**：Fixed
 - **模块**：agent-pap Prompt 优化 / `experiments/fix_probe.py`、`docs/*`、`protocol/v1.yaml`
 
 ## 现象（贴原文，别总结）
@@ -35,9 +35,10 @@ V3=3/3；当前 686B 的 `v_lean` 槽体不在任何一条 `fix_probe` 条件里
   四条件各 15 次：v_lean+HINT 15/15、v_simple+HINT 15/15、v_simple 无 HINT
   6/15、v_lean 无 HINT 0/15 E_UNPARSABLE；结论是不支持“v_lean 明显更优”，
   关键因素是调用方 HINT；
-- 默认 v_lean 与 system 字节未改；槽正文旧数字（“705B，3/3”）仍需单独
-  变更评审。状态 Mitigated，不冒充已全面重验。
-- 相关 commit：agent-pap `82a50c8`（本轮审计与修复）。
+- 默认 v_lean 保留、system 字节保持 686；槽正文旧数字（“705B，3/3”）已于
+  第二轮等字节替换为“单轮对照支持精简； 信封由调用方补，代价是每轮少一份
+  结构化收尾。”，快照 `snapshots/system_sha256.json` 重建，测试仍通过；
+- 相关 commit：agent-pap `82a50c8`（审计）、`406a098`（槽正文与 NOTE 协议收尾）。
 
 ## 预防
 

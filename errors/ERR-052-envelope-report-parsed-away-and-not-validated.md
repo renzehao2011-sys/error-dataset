@@ -23,7 +23,7 @@
 - `parse()` 回填四键；
 - `check()` 先校验 headers 顺序，再在 META 解析后调用 `check_report(meta)`；
 - 新增 3 条测试：报告 roundtrip、部分报告被 emit/check 拒绝、乱序分区被拒绝；
-- 全量测试 493 passed；system 字节未变。
+- 全量测试当时 493 passed；后续第二轮补 NOTE/代码块测试后 495 passed，system 字节未变。
 
 ## 预防
 
@@ -34,5 +34,5 @@
 
 ## 现场
 
-`agent-pap/pap/envelope.py:125-150,218-233`、`tests/test_envelope_report.py:64-110` · commit `82a50c8`
+`agent-pap/pap/envelope.py:125-150,218-233`、`tests/test_envelope_report.py:64-110` · commits `82a50c8` / `406a098`
 相关：ERR-015、ERR-051

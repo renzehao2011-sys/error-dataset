@@ -31,7 +31,10 @@ user 末尾，未走 `envelope.parse/check`。
   “结构合规 / 多轮 drift”无归档证据；
 - `docs/EARLY_NEGATIVE_RECHECK.md` R1 标注复查范围和缺口；
 - `experiments/cache_probe.py` 等输出路径统一到 `experiments/results/`（同批审计）；
-- 状态 Mitigated：真实多轮输出实验尚未重跑。
+- 2026-12-22 第二轮补 `experiments/r1_output_recheck.py`：60 calls，
+  A/B tokens 中位 1544/1676（+8.6%）、PASS 13/30 vs 14/30；B 的 parse/check
+  28/30、NOTE 最大 60；旧 +33.5% 与“结构合规 3/3”未复现；
+- 状态 Mitigated：单轮结构合规已有新原始数据，真实多轮 drift 实验仍未重跑。
 
 ## 预防
 
@@ -44,5 +47,5 @@ user 末尾，未走 `envelope.parse/check`。
 ## 现场
 
 `agent-pap/README.md:109-123`、`experiments/output_ab.py`、
-`experiments/results/output_ab.json`、`docs/EARLY_OPTIMIZATION_AUDIT.md` · commit `82a50c8`
+`experiments/results/output_ab.json`、`docs/EARLY_OPTIMIZATION_AUDIT.md` · commits `82a50c8` / `912ac7a`
 相关：ERR-039、ERR-050
