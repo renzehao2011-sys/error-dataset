@@ -100,3 +100,4 @@
 | [052](./errors/ERR-052-envelope-report-parsed-away-and-not-validated.md) | 四条报告 parse 丢弃、emit/check 未校验四段齐全与分区顺序 | S2 |
 | [053](./errors/ERR-053-readme-test-count-492-wrong.md) | README 测试数误写 492，实际 490，门禁变红 | S3 |
 | [054](./errors/ERR-054-code-after-note-bypasses-note-limit.md) | 代码块跟在 NOTE 后被并入 NOTE，runner 不走 check，NOTE 上限失效 | S2 |
+| [055](./errors/ERR-055-vlean-hint-missing-meta-template.md) | v_lean+HINT 不列 META 七行字段，旧 parse 放行；接入 check 后 0/10 | S1 |

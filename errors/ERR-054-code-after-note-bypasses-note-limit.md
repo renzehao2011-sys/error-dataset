@@ -30,7 +30,7 @@
 - `runner.invalid_envelope()` 在 parse 后调用 `E.check()`（保留 E_EMPTY_OK 优先）；
 - 新增测试：代码块在 NOTE 后不污染 note 且 `invalid_envelope` 通过；超长 NOTE
   被 `E.check` 拒绝；
-- 全量测试 495 passed；v_lean 槽正文等字节改写仍 686B，快照重建；
+- 全量测试当时 495 passed（第三轮补 HINT 测试后 496）；v_lean 槽正文等字节改写仍 686B，快照重建；
 - commit `406a098`。
 
 ## 预防

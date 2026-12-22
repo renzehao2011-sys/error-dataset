@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 54 条。
+一行一条，按编号排。共 55 条。
 
 | 编号 | 一句话 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|
@@ -58,3 +58,4 @@
 | ERR-052 | 四条报告 emit 得出但 parse 丢弃，四段齐全/分区顺序也未校验 | S2 | Fixed | [`ERR-052-envelope-report-parsed-away-and-not-validated.md`](./ERR-052-envelope-report-parsed-away-and-not-validated.md) |
 | ERR-053 | T30 把 README 测试数改成 492，实际 490，门禁变红 | S3 | Fixed | [`ERR-053-readme-test-count-492-wrong.md`](./ERR-053-readme-test-count-492-wrong.md) |
 | ERR-054 | 代码块放在 NOTE 后被并进 NOTE，runner 又不走 check，NOTE 上限失效 | S2 | Fixed | [`ERR-054-code-after-note-bypasses-note-limit.md`](./ERR-054-code-after-note-bypasses-note-limit.md) |
+| ERR-055 | v_lean+HINT 不列 META 七行字段，旧 runner 只 parse 掩盖；接入 check 后 0/10 | S1 | Fixed | [`ERR-055-vlean-hint-missing-meta-template.md`](./ERR-055-vlean-hint-missing-meta-template.md) |
