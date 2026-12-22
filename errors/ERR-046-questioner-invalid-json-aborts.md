@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：T15 初始规划 / agent-pap questioner、`planning_loop.py`、`t15_cli.py`
+- **分类**：pap-longrun / 规划与任务契约
 
 ## 现象（贴原文，别总结）
 

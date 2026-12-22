@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-04 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：L2 executor
+- **分类**：agent-pap / 协议与执行
 
 ## 现象
 `replace_function(target, name, src)` 在 `name` 不存在时，原实现把源码**追加到文件末尾**并返回

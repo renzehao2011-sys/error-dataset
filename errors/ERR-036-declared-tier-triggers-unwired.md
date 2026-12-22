@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S2 ｜ **状态**：Open
 - **模块**：O4 审查触发 / O6 DecisionGate / `pap-longrun/t15_driver.py`
+- **分类**：pap-longrun / 状态与决策
 
 ## 现象（贴原文，别总结）
 

@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S2 ｜ **状态**：Fixed
 - **模块**：跨仓 submodule / `pap-longrun/vendor/agent-pap`、`docs/CONTRACT.md`
+- **分类**：pap-longrun / 集成与依赖
 
 ## 现象（贴原文，别总结）
 

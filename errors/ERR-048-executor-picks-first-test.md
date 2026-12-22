@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：T15 executor / `pap-longrun/agent_pap_executor.py`
+- **分类**：pap-longrun / 执行与验收
 
 ## 现象（贴原文，别总结）
 

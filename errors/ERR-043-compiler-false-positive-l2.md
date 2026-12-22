@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：agent-pap compiler / `pap/compiler.py`、T15 executor
+- **分类**：agent-pap / 编译与风险
 
 ## 现象（贴原文，别总结）
 

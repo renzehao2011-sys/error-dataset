@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S2 ｜ **状态**：Fixed
 - **模块**：T15 预算预警 / O6 DecisionGate / `pap-longrun/t15_driver.py`、`decision_store.py`
+- **分类**：pap-longrun / 状态与决策
 
 ## 现象（贴原文，别总结）
 

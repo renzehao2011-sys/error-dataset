@@ -2,6 +2,7 @@
 
 - **日期**：2026-11-30 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：experiments/
+- **分类**：通用 / 文件与环境
 
 ## 现象
 `ModuleNotFoundError: No module named 'coupon'` —— `experiments/ladder_l1.py` 跑不起来。

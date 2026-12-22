@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ERRORS = ROOT / "errors"
 LEVELS = {"S0", "S1", "S2", "S3"}
 STATUSES = ("Open", "Fixed", "Mitigated", "Recurring", "Disclosed")
+CATEGORY_PREFIXES = ("通用", "agent-pap", "pap-longrun")
 
 
 def metadata(text: str, label: str) -> str:
@@ -51,6 +52,10 @@ def main() -> int:
             problems.append(f"{error_id} 状态非法：{status!r}")
         if not metadata(text, "模块"):
             problems.append(f"{error_id} 缺模块")
+        category = metadata(text, "分类")
+        prefix, sep, sub = category.partition(" / ")
+        if not category or not sep or prefix not in CATEGORY_PREFIXES or not sub.strip():
+            problems.append(f"{error_id} 分类非法：{category!r}")
         for section in ("## 现象", "## 根因", "## 预防"):
             if section not in text:
                 problems.append(f"{error_id} 缺章节：{section}")
@@ -78,6 +83,14 @@ def main() -> int:
         for path, error_id in zip(files, ids):
             if path.name not in index_text:
                 problems.append(f"errors/README.md 缺文件链接：{path.name}")
+        categories = ERRORS / "CATEGORIES.md"
+        if not categories.is_file():
+            problems.append("缺 errors/CATEGORIES.md")
+        else:
+            categories_text = categories.read_text(encoding="utf-8")
+            for path in files:
+                if path.name not in categories_text:
+                    problems.append(f"errors/CATEGORIES.md 缺条目：{path.name}")
 
     top_index = ROOT / "README.md"
     if not top_index.is_file():

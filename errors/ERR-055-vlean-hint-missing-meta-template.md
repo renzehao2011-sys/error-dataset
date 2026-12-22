@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-22 ｜ **级别**：S1 ｜ **状态**：Fixed
 - **模块**：agent-pap 输出协议 / `pap/run_task.py`、`pap/runner.py`
+- **分类**：agent-pap / 协议与执行
 
 ## 现象（贴原文，别总结）
 

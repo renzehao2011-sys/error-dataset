@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-22 ｜ **级别**：S2 ｜ **状态**：Mitigated
 - **模块**：agent-pap Prompt 优化 / `experiments/fix_probe.py`、`docs/*`、`protocol/v1.yaml`
+- **分类**：通用 / 实验与文档
 
 ## 现象（贴原文，别总结）
 

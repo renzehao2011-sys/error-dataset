@@ -18,6 +18,8 @@
 
 ### 错误（ERR）
 
+- 分区与严重度总览：[errors/CATEGORIES.md](./errors/CATEGORIES.md)
+
 | # | 错误 | 级别 |
 |---|---|---|
 | [001](./errors/ERR-001-fake-envelope.md) | 信封手写「测试全绿」，verify 是 FAIL | S0 |

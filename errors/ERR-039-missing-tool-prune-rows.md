@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-21 ｜ **级别**：S2 ｜ **状态**：Mitigated
 - **模块**：agent-pap 工具剪枝实验 / `README.md`、`experiments/results/tool_prune.json`
+- **分类**：通用 / 证据与测量
 
 ## 现象（贴原文，别总结）
 

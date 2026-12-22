@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-22 ｜ **级别**：S2 ｜ **状态**：Mitigated
 - **模块**：agent-pap 输出优化 / `README.md`、`experiments/output_ab.py`
+- **分类**：通用 / 证据与测量
 
 ## 现象（贴原文，别总结）
 

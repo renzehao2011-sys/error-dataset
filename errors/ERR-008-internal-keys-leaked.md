@@ -2,6 +2,7 @@
 
 - **日期**：2026-12-04 ｜ **级别**：S2 ｜ **状态**：Fixed
 - **模块**：L2 runner
+- **分类**：agent-pap / 协议与执行
 
 ## 现象
 `ctx = {k: v for k, v in obs_ctx.items() if k != "__same__"}` —— 只排除了 `__same__`。

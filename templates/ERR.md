@@ -3,6 +3,7 @@
 - **日期**：YYYY-MM-DD ｜ **级别**：S0 崩主线 / S1 功能错 / S2 隐患 / S3 瑕疵
 - **状态**：Open / Fixed / Mitigated / Recurring
 - **模块**：<哪一层>
+- **分类**：通用 / 证据与测量（或 `agent-pap / ...`、`pap-longrun / ...`）
 
 ## 现象（贴原文，别总结）
 ```
