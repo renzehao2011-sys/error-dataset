@@ -40,7 +40,8 @@ assert "observe_refused" in kinds, kinds
 assert sum(1 for t in res.turns if t.kind == "observe") <= 2, kinds
 ```
 
-commit `9deae00`（pap）· 同步到 AgentCacheBoost `pap/tests/test_runner.py`
+commit `c9698c8`（pap）· 同步到 AgentCacheBoost `pap/tests/test_runner.py`
+（2026-12-26 复核更正：原引 `9deae00` 只是 docs 提交）
 
 ## 预防
 - [ ] **新增/修改任何断言，故意破坏被测代码一次，确认它变红**

@@ -7,9 +7,9 @@
 | ERR-001 | 信封手写「测试全绿」，同一轮 verify 是 FAIL | 通用 / 证据与测量 | S0 | Fixed | [`ERR-001-fake-envelope.md`](./ERR-001-fake-envelope.md) |
 | ERR-002 | 把一次采样的 65% 写成「通过率」 | 通用 / 证据与测量 | S1 | Fixed | [`ERR-002-single-run-as-rate.md`](./ERR-002-single-run-as-rate.md) |
 | ERR-003 | 用 5 次采样判「稳过 / 稳挂」 | 通用 / 证据与测量 | S1 | Fixed | [`ERR-003-five-samples-classify.md`](./ERR-003-five-samples-classify.md) |
-| ERR-004 | `audit_fp.py` 从未成功运行过 | 通用 / 测试与门禁 | S1 | Fixed | [`ERR-004-audit-never-ran.md`](./ERR-004-audit-never-ran.md) |
+| ERR-004 | `audit_fp.py` 从未成功运行过 | 通用 / 测试与门禁 | S1 | Mitigated | [`ERR-004-audit-never-ran.md`](./ERR-004-audit-never-ran.md) |
 | ERR-005 | 20 条金标里 4 条本身写错 | 通用 / 测试与门禁 | S0 | Fixed | [`ERR-005-golden-self-defects.md`](./ERR-005-golden-self-defects.md) |
-| ERR-006 | 把波动归因到 temperature | 通用 / 证据与测量 | S2 | Fixed | [`ERR-006-temperature-hypothesis.md`](./ERR-006-temperature-hypothesis.md) |
+| ERR-006 | 把波动归因到 temperature | 通用 / 证据与测量 | S2 | Mitigated | [`ERR-006-temperature-hypothesis.md`](./ERR-006-temperature-hypothesis.md) |
 | ERR-007 | `delta=` 传给模型的是路径名，不是文件内容 | agent-pap / 协议与执行 | S0 | Fixed | [`ERR-007-delta-passed-keys.md`](./ERR-007-delta-passed-keys.md) |
 | ERR-008 | runner 内部键（`__error__` / `__refuse__`）漏进模型上下文 | agent-pap / 协议与执行 | S2 | Fixed | [`ERR-008-internal-keys-leaked.md`](./ERR-008-internal-keys-leaked.md) |
 | ERR-009 | 函数名写错被当成「新增函数」静默追加 | agent-pap / 协议与执行 | S1 | Fixed | [`ERR-009-wrong-func-treated-as-add.md`](./ERR-009-wrong-func-treated-as-add.md) |

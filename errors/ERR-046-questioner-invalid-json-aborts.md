@@ -32,7 +32,7 @@ Expecting ',' delimiter
 
 ## 解决
 
-**尚未修复（Open）**。建议在 planning_loop 对 questioner 的一次可重试格式
+**当时尚未修复（Open）**（后续修复见文末）。建议在 planning_loop 对 questioner 的一次可重试格式
 错误做有限重试（记录每次原文/原因），或在无法解析时返回结构化
 `needs_clarification/prepare_failed`，不抛出裸异常；不得把格式错误当成
 “没有歧义”。
@@ -60,3 +60,7 @@ Expecting ',' delimiter
 系统/用户提示强化为“单个合法 JSON 对象，不要 Markdown/代码块/尾随文字/
 尾随逗号，双引号必须转义，无问题也必须返回 {"ambiguity":[]}”（commit
 `b9eabc0`）。
+
+**2026-12-26 复核补充**：questioner 已迁到 `workflow/questioner.py`，
+`vendor/agent-pap` 已移除；当前重试/纯 JSON 约束在 `t15_runtime.py` 和
+`workflow/questioner.py`。行为与状态 Fixed 仍成立。

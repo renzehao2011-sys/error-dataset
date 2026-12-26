@@ -28,7 +28,7 @@ executor 对每个任务都使用全局 `test_path`，T1 修改 `pap/select_tool
 
 ## 解决
 
-**尚未修复**：本次已改为不传 `--test`，让 executor 按各任务 verify 推导测试；
+**当时尚未修复**（后续修复见文末）：本次已改为不传 `--test`，让 executor 按各任务 verify 推导测试；
 T15 侧应增加：多任务计划下禁止/警告全局 `--test` 与 task.verify 冲突，
 或让 `--test` 只作用于单任务入口；并补多任务不同 verify 的集成测试。
 
@@ -52,3 +52,6 @@ R2 对照日志 `/tmp/agent-pap-r2-t15d.log` 与 `/tmp/agent-pap-r2-t15f.log`
 **后续修复（2026-12-21）**：`t15_cli` 在 prepare 后检查全局 `--test` 与每个
 任务的 verify；冲突则返回 2；`agent_pap_executor` 在 executor 内也拒绝静态
 test_path 与 task.verify 冲突（ValueError）。新增 CLI/executor 回归测试。
+
+**2026-12-26 复核补充**：T31-d 后 `agent_pap_executor.py` 已删除；当前冲突
+检查在 `core/executor.py`（以及 `t15_cli.py`），修复行为已迁移。

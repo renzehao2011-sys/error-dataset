@@ -34,7 +34,7 @@ V3=3/3；当前 686B 的 `v_lean` 槽体不在任何一条 `fix_probe` 条件里
   HANDOFF/PARAM_DECISION_FUNCTIONS/OPTIMIZATION_ROADMAP 等已改；
 - 新增预注册 `experiments/v_lean_runner_review.py` 并真跑当前 runner+HINT
   四条件各 15 次：v_lean+HINT 15/15、v_simple+HINT 15/15、v_simple 无 HINT
-  6/15、v_lean 无 HINT 0/15 E_UNPARSABLE；结论是不支持“v_lean 明显更优”，
+  5/15、v_lean 无 HINT 0/15 E_UNPARSABLE；结论是不支持“v_lean 明显更优”，
   关键因素是调用方 HINT；
 - 默认 v_lean 保留、system 字节保持 686；槽正文旧数字（“705B，3/3”）已于
   第二轮等字节替换为“单轮对照支持精简； 信封由调用方补，代价是每轮少一份
@@ -61,3 +61,7 @@ V3=3/3；当前 686B 的 `v_lean` 槽体不在任何一条 `fix_probe` 条件里
 `experiments/fix_probe.py` 仍保留 V2/V3 两个标签（当前仍生成同一 705B 文本，
 未加“输入必须不同”的断言）。因此状态从 Fixed 调为 Mitigated：错误宣称已清，
 实验脚本的防复现问题仍在。
+
+**2026-12-26 复核补充**：`v_lean_runner_review_precheck.json` 中
+v_simple 无 HINT 是 6/15；最终 `v_lean_runner_review.json` 是 5/15。
+主文已按最终结果改为 5/15，比较时需区分 precheck 与最终重跑。

@@ -47,3 +47,7 @@ T15 的 `import_agent_pap()` 读取的是 vendored 协议和 Worker，而不是�
 `pap-longrun/.gitmodules`、`vendor/agent-pap`（旧 `f3d4154` → 新 `67d8e82`）、
 `docs/CONTRACT.md:11` · 修复 commit `772696f`
 相关：ERR-037、ERR-036
+
+**2026-12-26 复核补充**：T31-d 后 `pap-longrun/vendor/agent-pap` 与
+`.gitmodules` 已移除，T15 改用自有 `core/worker`；本条现场只作历史，
+当前无需再同步子模块。

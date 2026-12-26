@@ -25,3 +25,8 @@
 
 ## 现场
 `experiments/ablation.py` · 相关：AI-PAT-003
+
+**2026-12-26 复核补充**：三处装置 bug 真实（旧 `STATE.md` /
+`gate_selfcheck.py` 有记录）；修后 15/15 是裸任务结果，不是消融表重跑。
+当前 `ablation.json` 中协议 system 的 0/6（S1U0）和 1/6（S1U1）是模型
+`code:false` 的真实结果，不能继续归因于这三个 bug；引用消融结论请用当前 JSON。

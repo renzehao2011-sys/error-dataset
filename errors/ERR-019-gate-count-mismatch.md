@@ -44,9 +44,14 @@ README：
 
 ## 解决
 
-- `run.sh` 注释与 README 标题改为「十道」
+- README 标题改为「十道」（run.sh 注释当时未同步，后续才随门禁数更新）
 - README 测试数 191 → 218（同一个问题的另一处）
 - commit `bf41ed9`
+
+**2026-12-26 复核补充**：`bf41ed9` 的 README 中文标题确实改为“十道”，但当时
+`run.sh` 注释仍是“十一项”，`README.en.md` 至今仍是 Nine gates/191 tests；
+`check_gate_count` 只检查中文 README 且无单测。当前 `run.sh`/中文 README
+已随门禁数变为 19，英文 README 仍过期，需要另修。
 
 ## 预防
 

@@ -30,7 +30,7 @@ experiments/tool_prune.py: 未出现在节点产物清单中；证据内容仍�
 
 ## 解决
 
-**已修复（2026-12-21）**：当多个测试文件候选时，按任务 title 中的路径/符号
+**旧修复（2026-12-21；后续已改为全量运行，见文末）**：当多个测试文件候选时，按任务 title 中的路径/符号
 token 给测试文件名打分，选与本任务更相关的文件；新增回归测试：
 
 ```text
@@ -47,7 +47,9 @@ test_executor_selects_matching_test_from_multiple_verify_paths
 - [ ] executor 成功后仍应让 gate 覆盖完整 verify；不要把 O4 review 当第一道
       发现“没改文件”的防线。
 - [ ] 门禁候选：多 test 路径 + 任务标题指向另一个模块时，必须选对目标测试。
-- [x] 自动化：`tests/test_agent_pap_executor.py` 多候选测试选择用例。
+- [x] 自动化：旧多候选测试用例已随 T31-d 删除；当前由
+      `tests/test_core_executor.py::test_executor_runs_all_task_tests_not_just_first`
+      守护。
 
 ## 现场
 
@@ -55,3 +57,6 @@ test_executor_selects_matching_test_from_multiple_verify_paths
 `tests/test_agent_pap_executor.py`；
 T15 日志 `/tmp/agent-pap-r2-t15q.log`、review artifact
 `reviews/R-T2-*` · 相关：ERR-042、ERR-047
+
+**2026-12-26 复核补充**：T31-d 后 `agent_pap_executor.py` 已删除；当前
+`core/executor.py` 会跑任务 verify 的全部测试，不再按 title 选第一个。

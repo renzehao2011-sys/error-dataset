@@ -54,3 +54,7 @@ T15 没有做结构规范化或友好拒绝，CLI 直接打印 traceback，任�
 `parent == draft.plan_id` 规范化为根 `""`；其它未知 parent 抛 DriverError；
 `t15_cli` 捕获 DriverError/ValueError 并打印 `prepare failed:` 返回 2。
 新增规范化、未知 parent、CLI 失败处理测试。
+
+**2026-12-26 复核补充**：修复 commit 为 `973a6e5`；但当前
+`tests/test_t15_cli.py` 没有 CLI 失败处理测试，只有 driver 的两条 parent
+测试，“新增 … CLI 失败处理测试”应改为待补。

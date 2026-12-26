@@ -71,6 +71,12 @@ commit `ee5dbdf`。
 `experiments/section_sweep.py:36` · commit `ee5dbdf`
 相关：ERR-013（ab 硬编码把全判「无可应用」）、AI-PAT-002（一次观察当结论）
 
+**2026-12-26 复核补充**：当前“只做减法”的配置、`--selfcheck` 和修后
+1943/1584/908/549 数字真实；但第一版 3315/2639/2280 的原始输出未留档，
+`ee5dbdf` 只能证明最终脚本落地，不能证明修复前输出；`section_sweep.py`
+的 selfcheck 注释把历史 bug 说成 `total - discount` 写成 `total + discount`，
+与本条 sections 互换不是同一件事，需要修正。保留为防再犯记录。
+
 ## 影响面
 
 这个矩阵只跑了一次就被推翻，**没有结论被引用**。

@@ -60,3 +60,7 @@ g22_access_log     0
 - [ ] 每次新增记账字段，先查一遍该列的分布（`SELECT COUNT(*) WHERE col>0`）
 
 相关：ERR-019（`verify(threshold=0.97)` 从未生效）同一族 —— **不是没实现，是实现了但值是空的**。
+
+**2026-12-26 复核补充**：`Result` 真值记账与门禁真实；但“三处假数全部改成
+`res.tokens_*`”不严谨：`pipeline.py` 的 compile 估算仍硬编码，只是被
+`NO_MODEL_KINDS` 按“不调模型”豁免。

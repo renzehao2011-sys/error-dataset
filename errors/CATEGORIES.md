@@ -44,7 +44,7 @@
 
 | 编号 | 级别 | 状态 | 错误 |
 |---|---|---|---|
-| [ERR-004](./ERR-004-audit-never-ran.md) | S1 | Fixed | `audit_fp.py` 从未成功运行过 |
+| [ERR-004](./ERR-004-audit-never-ran.md) | S1 | Mitigated（脚本能跑，结果/门禁未落实） | `audit_fp.py` 从未成功运行过 |
 | [ERR-005](./ERR-005-golden-self-defects.md) | S0 | Fixed | 20 条金标里 4 条本身写错 |
 | [ERR-015](./ERR-015-tautological-assertion.md) | S0 | Fixed | 测试里的断言是 `if False else True`，永远通过 |
 | [ERR-017](./ERR-017-rename-broke-name-checks.md) | S1 | Fixed | 重构后所有「按模块名」的装置静默归零，其中一个还是守卫测试 |
@@ -58,10 +58,10 @@
 | [ERR-001](./ERR-001-fake-envelope.md) | S0 | Fixed | 信封手写「测试全绿」，同一轮 verify 是 FAIL |
 | [ERR-002](./ERR-002-single-run-as-rate.md) | S1 | Fixed | 把一次采样的 65% 写成「通过率」 |
 | [ERR-003](./ERR-003-five-samples-classify.md) | S1 | Fixed | 用 5 次采样判「稳过 / 稳挂」 |
-| [ERR-006](./ERR-006-temperature-hypothesis.md) | S2 | Fixed（假设被证伪） | 把波动归因到 temperature |
+| [ERR-006](./ERR-006-temperature-hypothesis.md) | S2 | Mitigated（机制未定） | 把波动归因到 temperature |
 | [ERR-014](./ERR-014-100pct-called-stable.md) | S2 | Open（口径已改，待更大样本） | 60/60 被当成「稳定 100%」 |
 | [ERR-020](./ERR-020-two-golden-judge-unmeasurable.md) | S1 | Fixed | 用 2 条金标判「参数测不出来」，并把结论写进不做清单 |
-| [ERR-021](./ERR-021-unclear-written-as-no-diff.md) | S2 | Fixed（措辞已改，实测待重跑） | 把「结果不明确」写成「测不出来」，且数字无留档 |
+| [ERR-021](./ERR-021-unclear-written-as-no-diff.md) | S2 | Fixed（D18 已结案 no_such_param） | 把「结果不明确」写成「测不出来」，且数字无留档 |
 | [ERR-022](./ERR-022-self-audit-is-self-report.md) | S1 | Mitigated（漏洞已补，独立审查待做） | 把「结构化自陈」当成「自审查」，还配了一条假检查 |
 | [ERR-039](./ERR-039-missing-tool-prune-rows.md) | S2 | Mitigated | README 的四档工具剪枝表有两行找不到原始数据，却被当成单调证据 |
 | [ERR-040](./ERR-040-selected-equals-core.md) | S2 | Mitigated | R2 的 selected 在 coupon 任务上恒等于 core，90 calls 不能验证核心外智能选择 |
@@ -144,4 +144,3 @@
 | 编号 | 级别 | 状态 | 错误 |
 |---|---|---|---|
 | [ERR-038](./ERR-038-vendored-submodule-stale.md) | S2 | Fixed | T27 只改了 agent-pap 仓库，T15 用的是 vendored submodule，修复仍未生效 |
-

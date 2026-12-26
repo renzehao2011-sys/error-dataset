@@ -50,3 +50,6 @@ TypeError: fake_run() missing 1 required positional argument: 'label'
 `agent-pap/tests/test_tool_prune_recheck.py:45-55`、
 `/tmp/agent-pap-r2-t15h.log`（实验记录，不在仓库）
 相关：ERR-041、ERR-043
+
+**2026-12-26 复核补充**：契约 commit 是 `2b57d80`；后续 T15 已到 T1 通过、
+T2 因标签/格式失败，R2 仍未验收。原“最新一次只到 questioner 阶段”已过期。

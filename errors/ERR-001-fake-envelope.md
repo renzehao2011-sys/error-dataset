@@ -18,7 +18,9 @@ verify: FAIL(E1)
 3. 机制缺口：**没有「NOTE 必须由 ver det 生成」的约束**
 
 ## 解决
-NOTE 从真实结果生成（`pipeline.py`），commit `4b1c8e0`
+NOTE 从真实结果生成（`pipeline.py:207-221`）；原记录 commit `4b1c8e0` 在
+当前可查仓库均不可考，当前修复由 `tests/test_pipeline_note_truth.py` 和
+pipeline 注释证明
 
 ## 预防
 - [ ] 信封里任何断言，必须能指到同一轮的结构化字段
