@@ -10,7 +10,7 @@
 |---|---:|---:|---:|---:|---:|
 | 通用 | 6 | 12 | 11 | 2 | 31 |
 | agent-pap | 2 | 5 | 5 | 0 | 12 |
-| pap-longrun | 0 | 11 | 5 | 0 | 16 |
+| pap-longrun | 0 | 12 | 5 | 0 | 17 |
 
 ## 按分区明细
 
@@ -119,6 +119,7 @@
 |---|---|---|---|
 | [ERR-042](./ERR-042-cli-test-overrides-task-verify.md) | S1 | Fixed | T15 的全局 --test 覆盖每任务 verify，T1 会用错验收测试 |
 | [ERR-048](./ERR-048-executor-picks-first-test.md) | S1 | Fixed | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK |
+| [ERR-060](./ERR-060-human-accept-reviewer-leak.md) | S1 | Fixed | human accept 后未恢复原 reviewer，后续任务跳过独立审查 |
 
 #### pap-longrun / 状态与决策
 

@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 59 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
+一行一条，按编号排。共 60 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
 
 | 编号 | 一句话 | 分类 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|---|
@@ -63,3 +63,4 @@
 | ERR-057 | planner 给出的 budget.rounds 小于任务数，导致任务未完成就 budget_exhausted | pap-longrun / 规划与任务契约 | S2 | Fixed | [`ERR-057-planner-budget-rounds.md`](./ERR-057-planner-budget-rounds.md) |
 | ERR-058 | planner next 列出全部任务导致 prepare 失败（next 最多 2 个） | pap-longrun / 规划与任务契约 | S1 | Fixed | [`ERR-058-planner-next-limit.md`](./ERR-058-planner-next-limit.md) |
 | ERR-059 | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps | pap-longrun / 规划与任务契约 | S1 | Fixed | [`ERR-059-validation-only-done-when.md`](./ERR-059-validation-only-done-when.md) |
+| ERR-060 | human accept 后未恢复原 reviewer，后续任务跳过独立审查 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-060-human-accept-reviewer-leak.md`](./ERR-060-human-accept-reviewer-leak.md) |

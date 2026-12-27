@@ -81,6 +81,7 @@
 | [057](./errors/ERR-057-planner-budget-rounds.md) | planner 给出的 budget.rounds 小于任务数，导致任务未完成就 budget_exhausted | S2 |
 | [058](./errors/ERR-058-planner-next-limit.md) | planner next 列出全部任务导致 prepare 失败（next 最多 2 个） | S1 |
 | [059](./errors/ERR-059-validation-only-done-when.md) | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps | S1 |
+| [060](./errors/ERR-060-human-accept-reviewer-leak.md) | human accept 后未恢复原 reviewer，后续任务跳过独立审查 | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 
