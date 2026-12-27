@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 55 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
+一行一条，按编号排。共 59 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
 
 | 编号 | 一句话 | 分类 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|---|
@@ -59,3 +59,7 @@
 | ERR-053 | T30 把 README 测试数改成 492，实际 490，门禁变红 | 通用 / 实验与文档 | S3 | Fixed | [`ERR-053-readme-test-count-492-wrong.md`](./ERR-053-readme-test-count-492-wrong.md) |
 | ERR-054 | 代码块放在 NOTE 后被并进 NOTE，runner 又不走 check，NOTE 上限失效 | agent-pap / 协议与执行 | S2 | Fixed | [`ERR-054-code-after-note-bypasses-note-limit.md`](./ERR-054-code-after-note-bypasses-note-limit.md) |
 | ERR-055 | v_lean+HINT 不列 META 七行字段，旧 runner 只 parse 掩盖；接入 check 后 0/10 | agent-pap / 协议与执行 | S1 | Fixed | [`ERR-055-vlean-hint-missing-meta-template.md`](./ERR-055-vlean-hint-missing-meta-template.md) |
+| ERR-056 | planner 在 requirement_refs 写非 A<n> 文本，被新执行前置检查误当缺失锚点拦截 | pap-longrun / 规划与任务契约 | S1 | Fixed | [`ERR-056-planner-requirement-refs.md`](./ERR-056-planner-requirement-refs.md) |
+| ERR-057 | planner 给出的 budget.rounds 小于任务数，导致任务未完成就 budget_exhausted | pap-longrun / 规划与任务契约 | S2 | Fixed | [`ERR-057-planner-budget-rounds.md`](./ERR-057-planner-budget-rounds.md) |
+| ERR-058 | planner next 列出全部任务导致 prepare 失败（next 最多 2 个） | pap-longrun / 规划与任务契约 | S1 | Fixed | [`ERR-058-planner-next-limit.md`](./ERR-058-planner-next-limit.md) |
+| ERR-059 | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps | pap-longrun / 规划与任务契约 | S1 | Fixed | [`ERR-059-validation-only-done-when.md`](./ERR-059-validation-only-done-when.md) |

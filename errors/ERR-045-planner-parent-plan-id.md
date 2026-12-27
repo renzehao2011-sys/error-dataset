@@ -30,7 +30,7 @@ T15 没有做结构规范化或友好拒绝，CLI 直接打印 traceback，任�
 
 ## 解决
 
-**尚未修复（Open）**。建议：
+**当时尚未修复（后续修复见文末）**。建议：
 - 确认契约：根任务 parent 应为空；若模型返回 `plan_id`，在 adapter 归一化为空
   或在 planning_loop 重问，并记录到事件/日志；
 - 对其它未知 parent 做结构化错误和一次重新规划，不让 traceback 冒到 CLI；
@@ -53,8 +53,8 @@ T15 没有做结构规范化或友好拒绝，CLI 直接打印 traceback，任�
 **后续修复（2026-12-21）**：`T15Driver._plan_from_draft` 把
 `parent == draft.plan_id` 规范化为根 `""`；其它未知 parent 抛 DriverError；
 `t15_cli` 捕获 DriverError/ValueError 并打印 `prepare failed:` 返回 2。
-新增规范化、未知 parent、CLI 失败处理测试。
+新增规范化、未知 parent 两条 driver 测试（CLI 失败处理测试未补）。
 
-**2026-12-26 复核补充**：修复 commit 为 `973a6e5`；但当前
+**2026-12-26 复核补充 / 2026-12-27 修正**：修复 commit 为 `973a6e5`；
 `tests/test_t15_cli.py` 没有 CLI 失败处理测试，只有 driver 的两条 parent
-测试，“新增 … CLI 失败处理测试”应改为待补。
+测试；原“新增 … CLI 失败处理测试”已改为未补。

@@ -63,3 +63,7 @@ experiments/attribution.py:30:   from pap import step_run as S
 - [x] `test_pap_never_imports_experiments`
 - [ ] **凡「模块 X 可用」的结论，先问：从包的入口 import 它，能成功吗？**
       「实验脚本里能跑」不等于「模块本身可用」。
+
+## 现场
+
+`pap/step_run.py`（原 `import ab`）、`experiments/ab.py`、`tests/test_line_boundary.py`

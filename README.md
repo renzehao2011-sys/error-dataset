@@ -67,6 +67,20 @@
 | [043](./errors/ERR-043-compiler-false-positive-l2.md) | compiler 把代码 verify 和“永不删除”误判成 verify/L2，T15 6 次 mutate 全不落盘 | S1 |
 | [044](./errors/ERR-044-hidden-experiment-helper-contract.md) | R2 验收测试依赖未写进任务契约的内部 helper，T15 实现成另一套接口 | S2 |
 | [045](./errors/ERR-045-planner-parent-plan-id.md) | T15 初始 planner 把 task.parent 设成 plan_id，prepare 直接抛 traceback | S1 |
+| [046](./errors/ERR-046-questioner-invalid-json-aborts.md) | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 |
+| [047](./errors/ERR-047-planner-drops-acceptance-contract.md) | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 |
+| [048](./errors/ERR-048-executor-picks-first-test.md) | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK | S1 |
+| [049](./errors/ERR-049-planner-invalid-json-aborts.md) | planner 返回非法 JSON 直接让 prepare 失败，没有重试 | S1 |
+| [050](./errors/ERR-050-fix-probe-same-condition-and-vlean-mislabel.md) | fix_probe 的 V2/V3 同条件却写成 705B→686B 提升；686B v_lean 未测 | S2 |
+| [051](./errors/ERR-051-output-optimisation-claims-without-raw-data.md) | 输出优化的结构合规/多轮 drift 无脚本和原始数据 | S2 |
+| [052](./errors/ERR-052-envelope-report-parsed-away-and-not-validated.md) | 四条报告 parse 丢弃、emit/check 未校验四段齐全与分区顺序 | S2 |
+| [053](./errors/ERR-053-readme-test-count-492-wrong.md) | README 测试数误写 492，实际 490，门禁变红 | S3 |
+| [054](./errors/ERR-054-code-after-note-bypasses-note-limit.md) | 代码块跟在 NOTE 后被并入 NOTE，runner 不走 check，NOTE 上限失效 | S2 |
+| [055](./errors/ERR-055-vlean-hint-missing-meta-template.md) | v_lean+HINT 不列 META 七行字段，旧 parse 放行；接入 check 后 0/10 | S1 |
+| [056](./errors/ERR-056-planner-requirement-refs.md) | planner 在 requirement_refs 写非 A<n> 文本，被新执行前置检查误当缺失锚点拦截 | S1 |
+| [057](./errors/ERR-057-planner-budget-rounds.md) | planner 给出的 budget.rounds 小于任务数，导致任务未完成就 budget_exhausted | S2 |
+| [058](./errors/ERR-058-planner-next-limit.md) | planner next 列出全部任务导致 prepare 失败（next 最多 2 个） | S1 |
+| [059](./errors/ERR-059-validation-only-done-when.md) | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps | S1 |
 
 ### AI 协作陷阱（AI-PAT）
 
@@ -93,13 +107,3 @@
 
 判据只有一条：**能不能指出「改了哪一行会让它变成能」？**
 指得出 → 是 bug。指不出且有不做的证据 → 才可能是边界。
-| [046](./errors/ERR-046-questioner-invalid-json-aborts.md) | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 | S1 |
-| [047](./errors/ERR-047-planner-drops-acceptance-contract.md) | T15 planner 丢掉原始任务里的验收标签/字段，executor 看不到完整契约 | S1 |
-| [048](./errors/ERR-048-executor-picks-first-test.md) | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK | S1 |
-| [049](./errors/ERR-049-planner-invalid-json-aborts.md) | planner 返回非法 JSON 直接让 prepare 失败，没有重试 | S1 |
-| [050](./errors/ERR-050-fix-probe-same-condition-and-vlean-mislabel.md) | fix_probe 的 V2/V3 同条件却写成 705B→686B 提升；686B v_lean 未测 | S2 |
-| [051](./errors/ERR-051-output-optimisation-claims-without-raw-data.md) | 输出优化的结构合规/多轮 drift 无脚本和原始数据 | S2 |
-| [052](./errors/ERR-052-envelope-report-parsed-away-and-not-validated.md) | 四条报告 parse 丢弃、emit/check 未校验四段齐全与分区顺序 | S2 |
-| [053](./errors/ERR-053-readme-test-count-492-wrong.md) | README 测试数误写 492，实际 490，门禁变红 | S3 |
-| [054](./errors/ERR-054-code-after-note-bypasses-note-limit.md) | 代码块跟在 NOTE 后被并入 NOTE，runner 不走 check，NOTE 上限失效 | S2 |
-| [055](./errors/ERR-055-vlean-hint-missing-meta-template.md) | v_lean+HINT 不列 META 七行字段，旧 parse 放行；接入 check 后 0/10 | S1 |

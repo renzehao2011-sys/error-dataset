@@ -64,3 +64,8 @@ return row["inf"] / row["total"]
 
 相关：ERR-019（`threshold=0.97` 从未使用）、ERR-022（假检查）——
 本项目的「声明了但不生效」已经出现三次，是本项目最高频的错误形状。
+
+## 现场
+
+`protocol/v1.yaml`（`roi_anxiety` / `roi_reckless`）、`pap/audit.py`（`C6_test_roi`）、
+`tests/test_inspect.py::test_roi_is_ratio_never_exceeds_one`

@@ -71,7 +71,10 @@ else:
 `no_such_param`，0.658 是结构上限，不是「窗口太短、缓存还在」。原“等重跑”
 已过期；当前 README 与 `pap/llm.py` 注释仍留有旧说法，需要在 agent-pap 另修。
 
+**2026-12-27 复核修正**：`README.md` 与 `pap/llm.py` 注释已按 D18 结论
+改写（agent-pap commit `2f6f4b1`）。
+
 ## 影响面
 
-`prompt_cache_retention` 至今是默认关闭的。关闭的依据是「测不出来」——
-而真实状态是「没测成」。如果它其实有效，这一项优化被搁置了两个月。
+`prompt_cache_retention` 至今默认关闭；D18 已确认 API 没有该字段
+（`no_such_param`），关闭没有造成实际损失。原“没测成/可能有效”的解读作废。

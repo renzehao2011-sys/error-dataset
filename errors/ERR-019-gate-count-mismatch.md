@@ -53,6 +53,9 @@ README：
 `check_gate_count` 只检查中文 README 且无单测。当前 `run.sh`/中文 README
 已随门禁数变为 19，英文 README 仍过期，需要另修。
 
+**2026-12-27 复核修正**：`README.en.md` 已同步为 19 gates / 496 tests
+（agent-pap commit `2f6f4b1`）；`check_gate_count` 仍只检查中文 README 且无单测。
+
 ## 预防
 
 - [ ] **凡是「N 项 / N 道 / N 条」这类计数，写的时候顺手 `grep -c` 数一遍**，

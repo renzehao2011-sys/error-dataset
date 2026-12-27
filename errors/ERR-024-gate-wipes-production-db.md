@@ -66,3 +66,7 @@ if db.exists():
       改成 `cp -r . /tmp/iso/proj` 再验证，输出「生产库 step 被改变：77 → 0」，真实库没被碰。
 - [x] 检查器第一版在空库上崩了（`meta` 无 `step` → `fetchone()` 返回 `None` 就下标访问）。
       **崩溃也算红，但形状不对**：它该报「step 被改变」，不是自己挂掉。
+
+## 现场
+
+`run.sh`、`pap/pipeline.py`（`run_once` 删除 `app.db`）、`tools/check_db_side_effect.py`

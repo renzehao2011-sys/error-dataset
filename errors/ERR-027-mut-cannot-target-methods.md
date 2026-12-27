@@ -62,6 +62,11 @@ AST 查找，而在调用前的目标名/def 名校验：
 最后一条是关键：现在失败信息是 `wrong_func_name`，模型不知道是「名字写错」
 还是「这里不支持方法」。**报错信息应该区分这两种情况。**
 
+## 现场
+
+`pap/executor.py`（`_find_function`）、`pap/runner.py`（目标名/顶层 def 校验）、
+`golden/cases/` 中的类方法金标 g25
+
 **2026-12-26 复核更正**：原条目把根因归为 `_find_function` 只遍历
 `tree.body`；当前与 `pap.archive-20261204` 代码均使用 `ast.walk`。
 类方法目标不支持的限制本身成立，但根因应改为上述目标名/顶层 def 比较。

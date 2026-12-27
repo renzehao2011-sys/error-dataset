@@ -99,3 +99,8 @@ def _finish(root: Path, res: "Result") -> "Result":
 - **ERR-002**（一次采样当通过率）：坑 B 同族
 
 **这四条的共同形状：代码的存在 ≠ 代码的执行。**
+
+## 现场
+
+`pap/runner.py`（`drive()`）、`pap/pipeline.py`、
+`tests/test_runner_py_mut.py::test_success_path_returns_code_hash`

@@ -41,7 +41,7 @@ T1 已能通过（select_with_core 实现正确），但 T2 无法看到原始�
 
 ## 解决
 
-**尚未修复（Open）**。建议：
+**当时尚未修复（后续实现见文末）**。建议：
 - planner prompt 要求每个 task.done_when 逐项保留原任务相关验收字段/标签，
   或把原始任务文本/要求引用随 StepRequest 传给 executor；
 - prepare 时检查原任务中的显式验收字段是否至少被某个 task.done_when

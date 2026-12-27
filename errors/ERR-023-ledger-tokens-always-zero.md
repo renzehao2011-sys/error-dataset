@@ -61,6 +61,11 @@ g22_access_log     0
 
 相关：ERR-019（`verify(threshold=0.97)` 从未生效）同一族 —— **不是没实现，是实现了但值是空的**。
 
+## 现场
+
+`pap/runner.py`（`Result`/`drive`）、`golden/run.py`、`pap/pipeline.py`、
+`pap/step_run.py`、`tools/check_ledger_honesty.py`
+
 **2026-12-26 复核补充**：`Result` 真值记账与门禁真实；但“三处假数全部改成
 `res.tokens_*`”不严谨：`pipeline.py` 的 compile 估算仍硬编码，只是被
 `NO_MODEL_KINDS` 按“不调模型”豁免。

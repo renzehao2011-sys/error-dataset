@@ -28,6 +28,7 @@ def main() -> int:
     if not files:
         problems.append("errors/ 下没有 ERR-*.md")
     ids: list[str] = []
+    counts: dict[tuple[str, str], int] = {}
     for path in files:
         number = re.match(r"^ERR-(\d{3})-[A-Za-z0-9-]+\.md$", path.name)
         if not number:
@@ -44,9 +45,12 @@ def main() -> int:
             problems.append(f"{error_id} 标题编号/标题不匹配：{first}")
         if not re.search(r"\*\*日期\*\*[：:]\s*\d{4}-\d{2}-\d{2}\b", text):
             problems.append(f"{error_id} 缺合法日期")
-        level = metadata(text, "级别").strip("*")
+        level_raw = metadata(text, "级别")
+        level = level_raw.strip("*")
         if level not in LEVELS:
             problems.append(f"{error_id} 级别非法：{level!r}")
+        elif level != level_raw:
+            problems.append(f"{error_id} 级别字段带了多余 Markdown：{level_raw!r}")
         status = metadata(text, "状态")
         if not status.startswith(STATUSES):
             problems.append(f"{error_id} 状态非法：{status!r}")
@@ -56,9 +60,13 @@ def main() -> int:
         prefix, sep, sub = category.partition(" / ")
         if not category or not sep or prefix not in CATEGORY_PREFIXES or not sub.strip():
             problems.append(f"{error_id} 分类非法：{category!r}")
+        if prefix:
+            counts[(prefix, level)] = counts.get((prefix, level), 0) + 1
         for section in ("## 现象", "## 根因", "## 预防"):
             if section not in text:
                 problems.append(f"{error_id} 缺章节：{section}")
+        if not re.search(r"^## 现场\s*$", text, re.MULTILINE):
+            problems.append(f"{error_id} 缺章节：## 现场")
         if "## 解决" not in text and "## 修法" not in text:
             problems.append(f"{error_id} 缺章节：## 解决/## 修法")
 
@@ -91,6 +99,26 @@ def main() -> int:
             for path in files:
                 if path.name not in categories_text:
                     problems.append(f"errors/CATEGORIES.md 缺条目：{path.name}")
+            summary: dict[str, list[int]] = {}
+            for line in categories_text.splitlines():
+                match = re.match(
+                    r"^\|\s*(通用|agent-pap|pap-longrun)\s*\|\s*"
+                    r"(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|",
+                    line)
+                if match:
+                    summary[match.group(1)] = [
+                        int(match.group(index)) for index in range(2, 7)]
+            for main in CATEGORY_PREFIXES:
+                got = summary.get(main)
+                if got is None:
+                    problems.append(f"errors/CATEGORIES.md 总览缺主分区：{main}")
+                    continue
+                expected = [counts.get((main, level), 0)
+                            for level in ("S0", "S1", "S2", "S3")]
+                expected.append(sum(expected))
+                if got != expected:
+                    problems.append(
+                        f"errors/CATEGORIES.md 总览计数不一致：{main} {got} != {expected}")
 
     top_index = ROOT / "README.md"
     if not top_index.is_file():
@@ -103,6 +131,17 @@ def main() -> int:
         top_ids = {f"ERR-{number}" for number in links}
         if top_ids != set(ids):
             problems.append("根 README.md 的 ERR 链接与文件列表不同步")
+        err_rows = re.findall(
+            r"^\|\s*\[(\d{3})\]\(\./errors/ERR-", top_text, re.MULTILINE)
+        if err_rows != sorted(err_rows):
+            problems.append("根 README.md 的 ERR 索引行顺序不是 001..N")
+        if len(err_rows) != len(ids):
+            problems.append("根 README.md 的 ERR 索引行数不是唯一 N 行")
+        ai_pat_at = top_text.find("### AI 协作陷阱")
+        if ai_pat_at != -1 and re.search(
+                r"^\|\s*\[(\d{3})\]\(\./errors/ERR-", top_text[ai_pat_at:],
+                re.MULTILINE):
+            problems.append("根 README.md 的 ERR 索引行出现在 ERR 表之外")
         for error_id in ids:
             number = error_id[-3:]
             filename = links.get(number)

@@ -85,3 +85,7 @@ raise RuntimeError("claims.append: 连续 8 次主键冲突")
 **共同教训：修一个 bug 时，先问「还有谁跟它长得一样」。**
 `store.bump` 和 `claims.append` 是同一天同一个人的同一种错，
 但如果只看「这次改的地方对不对」，就永远发现不了第二处。
+
+## 现场
+
+`pap/claims.py`、`experiments/concurrency_check.py`、`tests/test_claims.py`、`run.sh`

@@ -96,6 +96,10 @@ D1 那条已经补了「复用前先检查可信度」的注释（commit `e58944
 `MAX_BAD_RETRY` 仍待办；当前 `PARAM_SENSITIVITY.md` 仍残留
 “测不出来是有效结论/不是当前瓶颈”的旧句，需要清理。
 
+**2026-12-27 复核修正**：`PARAM_SENSITIVITY.md` 与 `README.md` 中的
+“测不出来是有效结论/不是当前瓶颈”旧句已清理，改为样本边界表述
+（agent-pap commit `2f6f4b1`）；`MAX_BAD_RETRY` 仍待 D17 重测。
+
 ## 影响面
 
 不直接影响代码。但它**冻结了一个参数的调优方向**：

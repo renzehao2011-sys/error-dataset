@@ -10,7 +10,7 @@
 |---|---:|---:|---:|---:|---:|
 | 通用 | 6 | 12 | 11 | 2 | 31 |
 | agent-pap | 2 | 5 | 5 | 0 | 12 |
-| pap-longrun | 0 | 8 | 4 | 0 | 12 |
+| pap-longrun | 0 | 11 | 5 | 0 | 16 |
 
 ## 按分区明细
 
@@ -138,6 +138,10 @@
 | [ERR-046](./ERR-046-questioner-invalid-json-aborts.md) | S1 | Fixed | questioner 返回非 JSON 直接把 prepare 崩掉，没有重试或降级 |
 | [ERR-047](./ERR-047-planner-drops-acceptance-contract.md) | S1 | Mitigated | T15 planner 丢掉了原始任务里的验收标签/字段，executor 看不到完整契约 |
 | [ERR-049](./ERR-049-planner-invalid-json-aborts.md) | S1 | Fixed | planner 返回非法 JSON 直接让 prepare 失败，没有重试 |
+| [ERR-056](./ERR-056-planner-requirement-refs.md) | S1 | Fixed | planner 在 requirement_refs 写非 A<n> 文本，被新执行前置检查误当缺失锚点拦截 |
+| [ERR-057](./ERR-057-planner-budget-rounds.md) | S2 | Fixed | planner 给出的 budget.rounds 小于任务数，导致任务未完成就 budget_exhausted |
+| [ERR-058](./ERR-058-planner-next-limit.md) | S1 | Fixed | planner next 列出全部任务导致 prepare 失败（next 最多 2 个） |
+| [ERR-059](./ERR-059-validation-only-done-when.md) | S1 | Fixed（仅 prompt 约束，未加机制兜底） | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps |
 
 #### pap-longrun / 集成与依赖
 
