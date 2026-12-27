@@ -65,7 +65,8 @@ AST 查找，而在调用前的目标名/def 名校验：
 ## 现场
 
 `pap/executor.py`（`_find_function`）、`pap/runner.py`（目标名/顶层 def 校验）、
-`golden/cases/` 中的类方法金标 g25
+`golden/cases/g25_base_override.json`（修后已改为模块级 `total_perimeter`；
+第一版类方法 g25 记录见 `docs/PARAM_SENSITIVITY.md` D23）
 
 **2026-12-26 复核更正**：原条目把根因归为 `_find_function` 只遍历
 `tree.body`；当前与 `pap.archive-20261204` 代码均使用 `ast.walk`。
