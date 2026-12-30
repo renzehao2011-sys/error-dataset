@@ -83,6 +83,13 @@
 | [059](./errors/ERR-059-validation-only-done-when.md) | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps | S1 |
 | [060](./errors/ERR-060-human-accept-reviewer-leak.md) | human accept 后未恢复原 reviewer，后续任务跳过独立审查 | S1 |
 | [061](./errors/ERR-061-every-step-review-milestone-gate.md) | every-step 审查误用 milestone 全量门禁，未来任务未完成会阻塞当前任务 | S1 |
+| [062](./errors/ERR-062-reasoning-truncation-loop.md) | 推理输出耗尽 max_tokens 后截断，runner 误当格式错并循环 | S1 |
+| [063](./errors/ERR-063-reviewer-truncation-no-budget.md) | reviewer 输出被截断时不提高预算，T20 复核中断 | S1 |
+| [064](./errors/ERR-064-worker-method-constant-mut.md) | worker mut 不接受类内缩进方法、Class.method 和模块级常量 | S1 |
+| [065](./errors/ERR-065-secret-guard-substring-false-positive.md) | 密钥检查用裸子串，task-input 等普通文本误报为明文密钥 | S1 |
+| [066](./errors/ERR-066-http-exception-not-retryable.md) | urllib 分块读取异常未归为可重试传输错误，长轨迹直接崩溃 | S1 |
+| [067](./errors/ERR-067-zone-header-in-fenced-code.md) | 协议解析把代码块内的分区头当协议头，修改 PROTOCOL_HINT 被拒绝 | S1 |
+| [068](./errors/ERR-068-t20-gate-stdout-wrong-count.md) | T20 R2 候选 gate_stdout 把两文件合计 14 passed 写进单文件 case | S3 |
 
 ### AI 协作陷阱（AI-PAT）
 

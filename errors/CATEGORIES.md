@@ -10,7 +10,7 @@
 |---|---:|---:|---:|---:|---:|
 | 通用 | 6 | 12 | 11 | 2 | 31 |
 | agent-pap | 2 | 5 | 5 | 0 | 12 |
-| pap-longrun | 0 | 13 | 5 | 0 | 18 |
+| pap-longrun | 0 | 19 | 5 | 1 | 25 |
 
 ## 按分区明细
 
@@ -121,6 +121,13 @@
 | [ERR-048](./ERR-048-executor-picks-first-test.md) | S1 | Fixed | T15 executor 多测试 verify 只取第一个匹配测试，T2 无改动却 executor ok，随后 review BLOCK |
 | [ERR-060](./ERR-060-human-accept-reviewer-leak.md) | S1 | Fixed | human accept 后未恢复原 reviewer，后续任务跳过独立审查 |
 | [ERR-061](./ERR-061-every-step-review-milestone-gate.md) | S1 | Fixed | every-step 审查误用 milestone 全量门禁，未来任务未完成会阻塞当前任务 |
+| [062](./ERR-062-reasoning-truncation-loop.md) | S1 | Fixed | 推理输出耗尽 max_tokens 后截断，runner 误当格式错并循环 |
+| [063](./ERR-063-reviewer-truncation-no-budget.md) | S1 | Fixed | reviewer 输出被截断时不提高预算，T20 复核中断 |
+| [064](./ERR-064-worker-method-constant-mut.md) | S1 | Fixed | worker mut 不接受类内缩进方法、Class.method 和模块级常量 |
+| [065](./ERR-065-secret-guard-substring-false-positive.md) | S1 | Fixed | 密钥检查用裸子串，task-input 等普通文本误报为明文密钥 |
+| [066](./ERR-066-http-exception-not-retryable.md) | S1 | Fixed | urllib 分块读取异常未归为可重试传输错误，长轨迹直接崩溃 |
+| [067](./ERR-067-zone-header-in-fenced-code.md) | S1 | Fixed | 协议解析把代码块内的分区头当协议头，修改 PROTOCOL_HINT 被拒绝 |
+| [068](./ERR-068-t20-gate-stdout-wrong-count.md) | S3 | Fixed | T20 R2 候选 gate_stdout 把两文件合计 14 passed 写进单文件 case |
 
 #### pap-longrun / 状态与决策
 

@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 61 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
+一行一条，按编号排。共 68 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
 
 | 编号 | 一句话 | 分类 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|---|
@@ -65,3 +65,10 @@
 | ERR-059 | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps | pap-longrun / 规划与任务契约 | S1 | Fixed | [`ERR-059-validation-only-done-when.md`](./ERR-059-validation-only-done-when.md) |
 | ERR-060 | human accept 后未恢复原 reviewer，后续任务跳过独立审查 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-060-human-accept-reviewer-leak.md`](./ERR-060-human-accept-reviewer-leak.md) |
 | ERR-061 | every-step 审查误用 milestone 全量门禁，未来任务未完成会阻塞当前任务 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-061-every-step-review-milestone-gate.md`](./ERR-061-every-step-review-milestone-gate.md) |
+| ERR-062 | 推理输出耗尽 max_tokens 后截断，runner 误当格式错并循环 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-062-reasoning-truncation-loop.md`](./ERR-062-reasoning-truncation-loop.md) |
+| ERR-063 | reviewer 输出被截断时不提高预算，T20 复核中断 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-063-reviewer-truncation-no-budget.md`](./ERR-063-reviewer-truncation-no-budget.md) |
+| ERR-064 | worker mut 不接受类内缩进方法、Class.method 和模块级常量 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-064-worker-method-constant-mut.md`](./ERR-064-worker-method-constant-mut.md) |
+| ERR-065 | 密钥检查用裸子串，task-input 等普通文本误报为明文密钥 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-065-secret-guard-substring-false-positive.md`](./ERR-065-secret-guard-substring-false-positive.md) |
+| ERR-066 | urllib 分块读取异常未归为可重试传输错误，长轨迹直接崩溃 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-066-http-exception-not-retryable.md`](./ERR-066-http-exception-not-retryable.md) |
+| ERR-067 | 协议解析把代码块内的分区头当协议头，修改 PROTOCOL_HINT 被拒绝 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-067-zone-header-in-fenced-code.md`](./ERR-067-zone-header-in-fenced-code.md) |
+| ERR-068 | T20 R2 候选 gate_stdout 把两文件合计 14 passed 写进单文件 case | pap-longrun / 执行与验收 | S3 | Fixed | [`ERR-068-t20-gate-stdout-wrong-count.md`](./ERR-068-t20-gate-stdout-wrong-count.md) |
