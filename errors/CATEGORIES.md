@@ -10,7 +10,7 @@
 |---|---:|---:|---:|---:|---:|
 | 通用 | 6 | 12 | 11 | 2 | 31 |
 | agent-pap | 2 | 5 | 5 | 0 | 12 |
-| pap-longrun | 0 | 19 | 5 | 1 | 25 |
+| pap-longrun | 0 | 22 | 10 | 1 | 33 |
 
 ## 按分区明细
 
@@ -128,6 +128,8 @@
 | [066](./ERR-066-http-exception-not-retryable.md) | S1 | Fixed | urllib 分块读取异常未归为可重试传输错误，长轨迹直接崩溃 |
 | [067](./ERR-067-zone-header-in-fenced-code.md) | S1 | Fixed | 协议解析把代码块内的分区头当协议头，修改 PROTOCOL_HINT 被拒绝 |
 | [068](./ERR-068-t20-gate-stdout-wrong-count.md) | S3 | Fixed | T20 R2 候选 gate_stdout 把两文件合计 14 passed 写进单文件 case |
+| [ERR-072](./ERR-072-o4-human-required-ignored.md) | S1 | Fixed | O4 `human_required=true` 被忽略，任务继续推进 |
+| [ERR-073](./ERR-073-hitl-write-content-unbound.md) | S1 | Fixed | HITL `file.write` 审批未绑定写入内容 |
 
 #### pap-longrun / 状态与决策
 
@@ -138,6 +140,10 @@
 | [ERR-034](./ERR-034-now-mismatch-terminal-gap.md) | S1 | Fixed | T19 的 NOW 取值和 driver 不一致且全 done 跳过终态，可能误判 unmapped 或漏掉结束空档 |
 | [ERR-035](./ERR-035-approved-sync-human-deadend.md) | S1 | Fixed | T19 的已批准 done_when 同步信任当前 plan，手工改动可绕过审批；HUMAN 阻断没有恢复出口 |
 | [ERR-036](./ERR-036-declared-tier-triggers-unwired.md) | S2 | Open | 分档触发条件声明了但没接线：O4 key-node triggers 与 DecisionGate milestone/budget 条件不可达 |
+| [ERR-069](./ERR-069-duplicate-decision-id-after-save.md) | S1 | Fixed | 重复 decision id 在任务保存为 done 后才抛异常 |
+| [ERR-070](./ERR-070-pending-review-duplicate-decisions.md) | S2 | Fixed | pending review 序列化重复决策抛 ValueError |
+| [ERR-071](./ERR-071-malformed-decision-rework.md) | S2 | Fixed | 非法 rework 的 AttributeError 漏出 E_BAD_DECISION |
+| [ERR-075](./ERR-075-test-basis-result-evidence-unmatched.md) | S2 | Fixed | test basis 的 test-result 证据未参与任务匹配 |
 
 #### pap-longrun / 规划与任务契约
 
@@ -151,6 +157,8 @@
 | [ERR-057](./ERR-057-planner-budget-rounds.md) | S2 | Fixed | planner 给出的 budget.rounds 小于任务数，导致任务未完成就 budget_exhausted |
 | [ERR-058](./ERR-058-planner-next-limit.md) | S1 | Fixed | planner next 列出全部任务导致 prepare 失败（next 最多 2 个） |
 | [ERR-059](./ERR-059-validation-only-done-when.md) | S1 | Fixed（仅 prompt 约束，未加机制兜底） | planner 把 tests 未修改列成 done_when，任务完成后 short planner 返回 gaps |
+| [ERR-074](./ERR-074-planner-duplicate-decision-conflict.md) | S2 | Fixed | planner 重复 decision id 的不同内容被静默丢弃 |
+| [ERR-076](./ERR-076-prompt-context-shadow.md) | S2 | Fixed | 规划上下文参数被本地源码变量 context 遮蔽 |
 
 #### pap-longrun / 集成与依赖
 

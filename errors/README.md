@@ -1,6 +1,6 @@
 # 错误索引
 
-一行一条，按编号排。共 68 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
+一行一条，按编号排。共 76 条。分区说明见 [CATEGORIES.md](./CATEGORIES.md)。
 
 | 编号 | 一句话 | 分类 | 级别 | 状态 | 文件 |
 |---|---|---|---|---|---|
@@ -72,3 +72,11 @@
 | ERR-066 | urllib 分块读取异常未归为可重试传输错误，长轨迹直接崩溃 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-066-http-exception-not-retryable.md`](./ERR-066-http-exception-not-retryable.md) |
 | ERR-067 | 协议解析把代码块内的分区头当协议头，修改 PROTOCOL_HINT 被拒绝 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-067-zone-header-in-fenced-code.md`](./ERR-067-zone-header-in-fenced-code.md) |
 | ERR-068 | T20 R2 候选 gate_stdout 把两文件合计 14 passed 写进单文件 case | pap-longrun / 执行与验收 | S3 | Fixed | [`ERR-068-t20-gate-stdout-wrong-count.md`](./ERR-068-t20-gate-stdout-wrong-count.md) |
+| ERR-069 | 重复 decision id 在任务保存为 done 后才抛异常 | pap-longrun / 状态与决策 | S1 | Fixed | [`ERR-069-duplicate-decision-id-after-save.md`](./ERR-069-duplicate-decision-id-after-save.md) |
+| ERR-070 | pending review 序列化重复决策抛 ValueError | pap-longrun / 状态与决策 | S2 | Fixed | [`ERR-070-pending-review-duplicate-decisions.md`](./ERR-070-pending-review-duplicate-decisions.md) |
+| ERR-071 | 非法 rework 的 AttributeError 漏出 E_BAD_DECISION | pap-longrun / 状态与决策 | S2 | Fixed | [`ERR-071-malformed-decision-rework.md`](./ERR-071-malformed-decision-rework.md) |
+| ERR-072 | O4 human_required=true 被忽略，任务继续推进 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-072-o4-human-required-ignored.md`](./ERR-072-o4-human-required-ignored.md) |
+| ERR-073 | HITL file.write 审批未绑定写入内容 | pap-longrun / 执行与验收 | S1 | Fixed | [`ERR-073-hitl-write-content-unbound.md`](./ERR-073-hitl-write-content-unbound.md) |
+| ERR-074 | planner 重复 decision id 的不同内容被静默丢弃 | pap-longrun / 规划与任务契约 | S2 | Fixed | [`ERR-074-planner-duplicate-decision-conflict.md`](./ERR-074-planner-duplicate-decision-conflict.md) |
+| ERR-075 | test basis 的 test-result 证据未参与任务匹配 | pap-longrun / 状态与决策 | S2 | Fixed | [`ERR-075-test-basis-result-evidence-unmatched.md`](./ERR-075-test-basis-result-evidence-unmatched.md) |
+| ERR-076 | 规划上下文参数被本地源码变量 context 遮蔽 | pap-longrun / 规划与任务契约 | S2 | Fixed | [`ERR-076-prompt-context-shadow.md`](./ERR-076-prompt-context-shadow.md) |

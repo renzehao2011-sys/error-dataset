@@ -90,6 +90,14 @@
 | [066](./errors/ERR-066-http-exception-not-retryable.md) | urllib 分块读取异常未归为可重试传输错误，长轨迹直接崩溃 | S1 |
 | [067](./errors/ERR-067-zone-header-in-fenced-code.md) | 协议解析把代码块内的分区头当协议头，修改 PROTOCOL_HINT 被拒绝 | S1 |
 | [068](./errors/ERR-068-t20-gate-stdout-wrong-count.md) | T20 R2 候选 gate_stdout 把两文件合计 14 passed 写进单文件 case | S3 |
+| [069](./errors/ERR-069-duplicate-decision-id-after-save.md) | 重复 decision id 在任务保存为 done 后才抛异常 | S1 |
+| [070](./errors/ERR-070-pending-review-duplicate-decisions.md) | pending review 序列化重复决策抛 ValueError | S2 |
+| [071](./errors/ERR-071-malformed-decision-rework.md) | 非法 rework 的 AttributeError 漏出 E_BAD_DECISION | S2 |
+| [072](./errors/ERR-072-o4-human-required-ignored.md) | O4 human_required=true 被忽略，任务继续推进 | S1 |
+| [073](./errors/ERR-073-hitl-write-content-unbound.md) | HITL file.write 审批未绑定写入内容 | S1 |
+| [074](./errors/ERR-074-planner-duplicate-decision-conflict.md) | planner 重复 decision id 的不同内容被静默丢弃 | S2 |
+| [075](./errors/ERR-075-test-basis-result-evidence-unmatched.md) | test basis 的 test-result 证据未参与任务匹配 | S2 |
+| [076](./errors/ERR-076-prompt-context-shadow.md) | 规划上下文参数被本地源码变量 context 遮蔽 | S2 |
 
 ### AI 协作陷阱（AI-PAT）
 
